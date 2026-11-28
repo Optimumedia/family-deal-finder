@@ -153,6 +153,57 @@
    "places_fetched": "2026-11-28",
    "season": "summer"
   },
+  "summer|baia domizia (campania)": {
+   "climate": {
+    "06": {
+     "air_max_c": 28.5,
+     "air_mean_c": 24.1,
+     "rain_days": 3,
+     "sea_c": 24.3,
+     "sea_ok": true,
+     "sun_h": 13.4
+    },
+    "07": {
+     "air_max_c": 31.1,
+     "air_mean_c": 26.7,
+     "rain_days": 5,
+     "sea_c": 27.1,
+     "sea_ok": true,
+     "sun_h": 13.6
+    },
+    "08": {
+     "air_max_c": 31.7,
+     "air_mean_c": 27.0,
+     "rain_days": 5,
+     "sea_c": 28.4,
+     "sea_ok": true,
+     "sun_h": 12.6
+    },
+    "09": {
+     "air_max_c": 26.9,
+     "air_mean_c": 22.3,
+     "rain_days": 8,
+     "sea_c": 26.2,
+     "sea_ok": true,
+     "sun_h": 10.8
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 41.215,
+   "lng": 13.79,
+   "name": "Baia Domizia (Campania)",
+   "places": {
+    "doctors_clinics": 0,
+    "hospital_km": 10.8,
+    "hospital_name": "Clinica Padre Pio",
+    "paediatric": 0,
+    "pharmacies": 0,
+    "playgrounds": 2,
+    "water_parks": 0
+   },
+   "places_fetched": "2026-11-28",
+   "season": "summer"
+  },
   "summer|belek, antalya coast": {
    "climate": {
     "06": {
@@ -204,6 +255,47 @@
    "places_fetched": "2026-11-26",
    "season": "summer"
   },
+  "summer|bečići, montenegro": {
+   "climate": {
+    "06": {
+     "air_max_c": 29.4,
+     "air_mean_c": 25.7,
+     "rain_days": 5,
+     "sea_c": 24.3,
+     "sea_ok": true,
+     "sun_h": 14.1
+    },
+    "07": {
+     "air_max_c": 31.3,
+     "air_mean_c": 27.6,
+     "rain_days": 7,
+     "sea_c": 26.2,
+     "sea_ok": true,
+     "sun_h": 13.9
+    },
+    "08": {
+     "air_max_c": 32.1,
+     "air_mean_c": 28.2,
+     "rain_days": 6,
+     "sea_c": 26.8,
+     "sea_ok": true,
+     "sun_h": 12.9
+    },
+    "09": {
+     "air_max_c": 26.5,
+     "air_mean_c": 22.8,
+     "rain_days": 12,
+     "sea_c": 25.8,
+     "sea_ok": true,
+     "sun_h": 10.6
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 42.282,
+   "lng": 18.87,
+   "name": "Bečići, Montenegro",
+   "season": "summer"
+  },
   "summer|bodrum peninsula, turkey": {
    "climate": {
     "06": {
@@ -253,6 +345,108 @@
     "water_parks": 0
    },
    "places_fetched": "2026-11-26",
+   "season": "summer"
+  },
+  "summer|capitolo, monopoli (apulia)": {
+   "climate": {
+    "06": {
+     "air_max_c": 26.1,
+     "air_mean_c": 24.4,
+     "rain_days": 2,
+     "sea_c": 23.9,
+     "sea_ok": false,
+     "sun_h": 13.8
+    },
+    "07": {
+     "air_max_c": 28.6,
+     "air_mean_c": 27.0,
+     "rain_days": 2,
+     "sea_c": 27.3,
+     "sea_ok": true,
+     "sun_h": 13.9
+    },
+    "08": {
+     "air_max_c": 29.1,
+     "air_mean_c": 27.3,
+     "rain_days": 3,
+     "sea_c": 28.0,
+     "sea_ok": true,
+     "sun_h": 12.9
+    },
+    "09": {
+     "air_max_c": 25.9,
+     "air_mean_c": 23.9,
+     "rain_days": 6,
+     "sea_c": 26.3,
+     "sea_ok": true,
+     "sun_h": 11.2
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 40.905,
+   "lng": 17.355,
+   "name": "Capitolo, Monopoli (Apulia)",
+   "places": {
+    "doctors_clinics": 0,
+    "hospital_km": 4.3,
+    "hospital_name": "Ospedale del Sud-Est Barese di Monopoli-Fasano",
+    "paediatric": 0,
+    "pharmacies": 1,
+    "playgrounds": 0,
+    "water_parks": 1
+   },
+   "places_fetched": "2026-11-28",
+   "season": "summer"
+  },
+  "summer|didim, aegean coast, turkey": {
+   "climate": {
+    "06": {
+     "air_max_c": 31.6,
+     "air_mean_c": 26.9,
+     "rain_days": 1,
+     "sea_c": 23.5,
+     "sea_ok": false,
+     "sun_h": 13.9
+    },
+    "07": {
+     "air_max_c": 33.6,
+     "air_mean_c": 29.0,
+     "rain_days": 0,
+     "sea_c": 25.3,
+     "sea_ok": true,
+     "sun_h": 13.8
+    },
+    "08": {
+     "air_max_c": 32.9,
+     "air_mean_c": 28.5,
+     "rain_days": 0,
+     "sea_c": 26.7,
+     "sea_ok": true,
+     "sun_h": 12.9
+    },
+    "09": {
+     "air_max_c": 29.2,
+     "air_mean_c": 25.1,
+     "rain_days": 2,
+     "sea_c": 25.3,
+     "sea_ok": true,
+     "sun_h": 11.7
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 37.3504,
+   "lng": 27.283,
+   "name": "Didim, Aegean coast, Turkey",
+   "places": {
+    "doctors_clinics": 2,
+    "hospital_km": 1.4,
+    "hospital_name": "Hastane",
+    "paediatric": 0,
+    "pharmacies": 9,
+    "playgrounds": 6,
+    "water_parks": 0
+   },
+   "places_fetched": "2026-11-28",
    "season": "summer"
   },
   "summer|dobre vode, montenegro": {
@@ -559,6 +753,57 @@
     "water_parks": 0
    },
    "places_fetched": "2026-11-26",
+   "season": "summer"
+  },
+  "summer|kalamitsi, sithonia, halkidiki": {
+   "climate": {
+    "06": {
+     "air_max_c": 30.3,
+     "air_mean_c": 26.4,
+     "rain_days": 4,
+     "sea_c": 24.4,
+     "sea_ok": true,
+     "sun_h": 14.2
+    },
+    "07": {
+     "air_max_c": 32.1,
+     "air_mean_c": 28.4,
+     "rain_days": 6,
+     "sea_c": 27.1,
+     "sea_ok": true,
+     "sun_h": 13.9
+    },
+    "08": {
+     "air_max_c": 31.7,
+     "air_mean_c": 27.8,
+     "rain_days": 3,
+     "sea_c": 26.7,
+     "sea_ok": true,
+     "sun_h": 12.9
+    },
+    "09": {
+     "air_max_c": 27.1,
+     "air_mean_c": 23.6,
+     "rain_days": 5,
+     "sea_c": 25.5,
+     "sea_ok": true,
+     "sun_h": 11.2
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 39.9931,
+   "lng": 23.9912,
+   "name": "Kalamitsi, Sithonia, Halkidiki",
+   "places": {
+    "doctors_clinics": 0,
+    "hospital_km": 20.6,
+    "hospital_name": "Aegean Medical Centre",
+    "paediatric": 0,
+    "pharmacies": 0,
+    "playgrounds": 4,
+    "water_parks": 0
+   },
+   "places_fetched": "2026-11-28",
    "season": "summer"
   },
   "summer|kassandra, halkidiki": {
@@ -1071,6 +1316,57 @@
    "places_fetched": "2026-11-28",
    "season": "summer"
   },
+  "summer|metamorfosi, sithonia, halkidiki": {
+   "climate": {
+    "06": {
+     "air_max_c": 30.4,
+     "air_mean_c": 26.3,
+     "rain_days": 3,
+     "sea_c": 25.5,
+     "sea_ok": true,
+     "sun_h": 14.2
+    },
+    "07": {
+     "air_max_c": 32.6,
+     "air_mean_c": 28.5,
+     "rain_days": 5,
+     "sea_c": 28.6,
+     "sea_ok": true,
+     "sun_h": 13.9
+    },
+    "08": {
+     "air_max_c": 32.1,
+     "air_mean_c": 28.1,
+     "rain_days": 2,
+     "sea_c": 28.0,
+     "sea_ok": true,
+     "sun_h": 12.8
+    },
+    "09": {
+     "air_max_c": 27.4,
+     "air_mean_c": 23.8,
+     "rain_days": 5,
+     "sea_c": 26.2,
+     "sea_ok": true,
+     "sun_h": 11.3
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 40.2282,
+   "lng": 23.6047,
+   "name": "Metamorfosi, Sithonia, Halkidiki",
+   "places": {
+    "doctors_clinics": 0,
+    "hospital_km": 8.3,
+    "hospital_name": "Health Center Agios Nikolaos",
+    "paediatric": 0,
+    "pharmacies": 0,
+    "playgrounds": 1,
+    "water_parks": 0
+   },
+   "places_fetched": "2026-11-28",
+   "season": "summer"
+  },
   "summer|nea propontida, halkidiki": {
    "climate": {
     "06": {
@@ -1530,6 +1826,57 @@
    "places_fetched": "2026-11-26",
    "season": "summer"
   },
+  "summer|ozdere, aegean coast, turkey": {
+   "climate": {
+    "06": {
+     "air_max_c": 34.0,
+     "air_mean_c": 27.7,
+     "rain_days": 1,
+     "sea_c": 23.7,
+     "sea_ok": false,
+     "sun_h": 13.9
+    },
+    "07": {
+     "air_max_c": 36.4,
+     "air_mean_c": 30.1,
+     "rain_days": 1,
+     "sea_c": 25.1,
+     "sea_ok": true,
+     "sun_h": 13.9
+    },
+    "08": {
+     "air_max_c": 35.6,
+     "air_mean_c": 29.4,
+     "rain_days": 1,
+     "sea_c": 25.9,
+     "sea_ok": true,
+     "sun_h": 13.0
+    },
+    "09": {
+     "air_max_c": 30.7,
+     "air_mean_c": 24.8,
+     "rain_days": 2,
+     "sea_c": 24.7,
+     "sea_ok": true,
+     "sun_h": 11.5
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 37.9897,
+   "lng": 27.1346,
+   "name": "Ozdere, Aegean coast, Turkey",
+   "places": {
+    "doctors_clinics": 0,
+    "hospital_km": 17.0,
+    "hospital_name": "Kuşadası Devlet Hastanesi",
+    "paediatric": 0,
+    "pharmacies": 3,
+    "playgrounds": 0,
+    "water_parks": 2
+   },
+   "places_fetched": "2026-11-28",
+   "season": "summer"
+  },
   "summer|paradise beach, thassos": {
    "climate": {
     "06": {
@@ -1683,6 +2030,108 @@
    "places_fetched": "2026-11-28",
    "season": "summer"
   },
+  "summer|pefkari, thassos": {
+   "climate": {
+    "06": {
+     "air_max_c": 31.5,
+     "air_mean_c": 27.4,
+     "rain_days": 4,
+     "sea_c": 24.7,
+     "sea_ok": true,
+     "sun_h": 14.2
+    },
+    "07": {
+     "air_max_c": 33.3,
+     "air_mean_c": 29.3,
+     "rain_days": 7,
+     "sea_c": 27.0,
+     "sea_ok": true,
+     "sun_h": 14.0
+    },
+    "08": {
+     "air_max_c": 32.8,
+     "air_mean_c": 28.4,
+     "rain_days": 4,
+     "sea_c": 26.6,
+     "sea_ok": true,
+     "sun_h": 12.9
+    },
+    "09": {
+     "air_max_c": 27.3,
+     "air_mean_c": 23.4,
+     "rain_days": 6,
+     "sea_c": 24.9,
+     "sea_ok": true,
+     "sun_h": 11.2
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 40.6181,
+   "lng": 24.5975,
+   "name": "Pefkari, Thassos",
+   "places": {
+    "doctors_clinics": 1,
+    "hospital_km": 13.5,
+    "hospital_name": "Κέντρο Υγείας Πρίνου",
+    "paediatric": 0,
+    "pharmacies": 2,
+    "playgrounds": 1,
+    "water_parks": 1
+   },
+   "places_fetched": "2026-11-28",
+   "season": "summer"
+  },
+  "summer|pefkochori, kassandra, halkidiki": {
+   "climate": {
+    "06": {
+     "air_max_c": 29.3,
+     "air_mean_c": 25.9,
+     "rain_days": 2,
+     "sea_c": 24.9,
+     "sea_ok": true,
+     "sun_h": 14.1
+    },
+    "07": {
+     "air_max_c": 31.6,
+     "air_mean_c": 28.3,
+     "rain_days": 4,
+     "sea_c": 27.8,
+     "sea_ok": true,
+     "sun_h": 13.9
+    },
+    "08": {
+     "air_max_c": 31.1,
+     "air_mean_c": 27.8,
+     "rain_days": 2,
+     "sea_c": 27.2,
+     "sea_ok": true,
+     "sun_h": 12.9
+    },
+    "09": {
+     "air_max_c": 26.9,
+     "air_mean_c": 23.9,
+     "rain_days": 6,
+     "sea_c": 25.9,
+     "sea_ok": true,
+     "sun_h": 11.2
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 39.9875,
+   "lng": 23.6198,
+   "name": "Pefkochori, Kassandra, Halkidiki",
+   "places": {
+    "doctors_clinics": 4,
+    "hospital_km": 18.4,
+    "hospital_name": "Aegean Medical Centre",
+    "paediatric": 0,
+    "pharmacies": 4,
+    "playgrounds": 0,
+    "water_parks": 1
+   },
+   "places_fetched": "2026-11-28",
+   "season": "summer"
+  },
   "summer|pefkohori, kassandra": {
    "climate": {
     "06": {
@@ -1781,6 +2230,108 @@
     "pharmacies": 4,
     "playgrounds": 0,
     "water_parks": 1
+   },
+   "places_fetched": "2026-11-28",
+   "season": "summer"
+  },
+  "summer|petrovac, montenegro": {
+   "climate": {
+    "06": {
+     "air_max_c": 29.3,
+     "air_mean_c": 25.5,
+     "rain_days": 4,
+     "sea_c": 24.5,
+     "sea_ok": true,
+     "sun_h": 14.0
+    },
+    "07": {
+     "air_max_c": 31.4,
+     "air_mean_c": 27.5,
+     "rain_days": 5,
+     "sea_c": 26.4,
+     "sea_ok": true,
+     "sun_h": 13.9
+    },
+    "08": {
+     "air_max_c": 32.1,
+     "air_mean_c": 28.1,
+     "rain_days": 4,
+     "sea_c": 26.9,
+     "sea_ok": true,
+     "sun_h": 12.8
+    },
+    "09": {
+     "air_max_c": 26.8,
+     "air_mean_c": 22.8,
+     "rain_days": 9,
+     "sea_c": 25.8,
+     "sea_ok": true,
+     "sun_h": 10.7
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 42.205,
+   "lng": 18.943,
+   "name": "Petrovac, Montenegro",
+   "places": {
+    "doctors_clinics": 0,
+    "hospital_km": 0.3,
+    "hospital_name": "hospital",
+    "paediatric": 0,
+    "pharmacies": 4,
+    "playgrounds": 7,
+    "water_parks": 0
+   },
+   "places_fetched": "2026-11-28",
+   "season": "summer"
+  },
+  "summer|platamona, sorso (sardinia)": {
+   "climate": {
+    "06": {
+     "air_max_c": 28.6,
+     "air_mean_c": 24.0,
+     "rain_days": 1,
+     "sea_c": 23.4,
+     "sea_ok": false,
+     "sun_h": 14.3
+    },
+    "07": {
+     "air_max_c": 31.0,
+     "air_mean_c": 26.6,
+     "rain_days": 1,
+     "sea_c": 26.2,
+     "sea_ok": true,
+     "sun_h": 13.8
+    },
+    "08": {
+     "air_max_c": 31.7,
+     "air_mean_c": 27.0,
+     "rain_days": 4,
+     "sea_c": 27.2,
+     "sea_ok": true,
+     "sun_h": 12.6
+    },
+    "09": {
+     "air_max_c": 27.5,
+     "air_mean_c": 23.2,
+     "rain_days": 5,
+     "sea_c": 25.0,
+     "sea_ok": true,
+     "sun_h": 11.0
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 40.81,
+   "lng": 8.47,
+   "name": "Platamona, Sorso (Sardinia)",
+   "places": {
+    "doctors_clinics": 1,
+    "hospital_km": 5.4,
+    "hospital_name": "hospital",
+    "paediatric": 0,
+    "pharmacies": 2,
+    "playgrounds": 2,
+    "water_parks": 0
    },
    "places_fetched": "2026-11-28",
    "season": "summer"
@@ -2346,6 +2897,108 @@
    "places_fetched": "2026-11-28",
    "season": "summer"
   },
+  "summer|skala prinos, thassos": {
+   "climate": {
+    "06": {
+     "air_max_c": 31.4,
+     "air_mean_c": 27.1,
+     "rain_days": 3,
+     "sea_c": 24.8,
+     "sea_ok": true,
+     "sun_h": 14.2
+    },
+    "07": {
+     "air_max_c": 33.5,
+     "air_mean_c": 29.2,
+     "rain_days": 5,
+     "sea_c": 27.2,
+     "sea_ok": true,
+     "sun_h": 14.0
+    },
+    "08": {
+     "air_max_c": 32.8,
+     "air_mean_c": 28.3,
+     "rain_days": 3,
+     "sea_c": 26.9,
+     "sea_ok": true,
+     "sun_h": 12.9
+    },
+    "09": {
+     "air_max_c": 27.4,
+     "air_mean_c": 23.5,
+     "rain_days": 6,
+     "sea_c": 25.1,
+     "sea_ok": true,
+     "sun_h": 11.2
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 40.7609,
+   "lng": 24.5644,
+   "name": "Skala Prinos, Thassos",
+   "places": {
+    "doctors_clinics": 1,
+    "hospital_km": 2.6,
+    "hospital_name": "Κέντρο Υγείας Πρίνου",
+    "paediatric": 0,
+    "pharmacies": 1,
+    "playgrounds": 3,
+    "water_parks": 0
+   },
+   "places_fetched": "2026-11-28",
+   "season": "summer"
+  },
+  "summer|skala rachoni, thassos": {
+   "climate": {
+    "06": {
+     "air_max_c": 30.5,
+     "air_mean_c": 25.5,
+     "rain_days": 2,
+     "sea_c": 25.2,
+     "sea_ok": true,
+     "sun_h": 14.1
+    },
+    "07": {
+     "air_max_c": 33.1,
+     "air_mean_c": 27.9,
+     "rain_days": 3,
+     "sea_c": 27.6,
+     "sea_ok": true,
+     "sun_h": 13.9
+    },
+    "08": {
+     "air_max_c": 33.1,
+     "air_mean_c": 27.7,
+     "rain_days": 2,
+     "sea_c": 27.1,
+     "sea_ok": true,
+     "sun_h": 12.9
+    },
+    "09": {
+     "air_max_c": 28.2,
+     "air_mean_c": 22.9,
+     "rain_days": 4,
+     "sea_c": 25.2,
+     "sea_ok": true,
+     "sun_h": 11.2
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 40.7923,
+   "lng": 24.6299,
+   "name": "Skala Rachoni, Thassos",
+   "places": {
+    "doctors_clinics": 1,
+    "hospital_km": 7.5,
+    "hospital_name": "Κέντρο Υγείας Πρίνου",
+    "paediatric": 0,
+    "pharmacies": 1,
+    "playgrounds": 1,
+    "water_parks": 0
+   },
+   "places_fetched": "2026-11-28",
+   "season": "summer"
+  },
   "summer|stavros, thessaloniki region": {
    "climate": {
     "06": {
@@ -2393,6 +3046,57 @@
     "pharmacies": 3,
     "playgrounds": 5,
     "water_parks": 1
+   },
+   "places_fetched": "2026-11-28",
+   "season": "summer"
+  },
+  "summer|stintino (sardinia)": {
+   "climate": {
+    "06": {
+     "air_max_c": 23.4,
+     "air_mean_c": 22.5,
+     "rain_days": 1,
+     "sea_c": 23.3,
+     "sea_ok": false,
+     "sun_h": 14.4
+    },
+    "07": {
+     "air_max_c": 26.2,
+     "air_mean_c": 25.3,
+     "rain_days": 2,
+     "sea_c": 26.0,
+     "sea_ok": true,
+     "sun_h": 13.9
+    },
+    "08": {
+     "air_max_c": 27.1,
+     "air_mean_c": 26.2,
+     "rain_days": 3,
+     "sea_c": 26.9,
+     "sea_ok": true,
+     "sun_h": 12.7
+    },
+    "09": {
+     "air_max_c": 24.5,
+     "air_mean_c": 23.6,
+     "rain_days": 5,
+     "sea_c": 24.9,
+     "sea_ok": true,
+     "sun_h": 11.1
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 40.917,
+   "lng": 8.225,
+   "name": "Stintino (Sardinia)",
+   "places": {
+    "doctors_clinics": 0,
+    "hospital_km": 17.2,
+    "hospital_name": "Lazzaretto di Cala Reale",
+    "paediatric": 0,
+    "pharmacies": 1,
+    "playgrounds": 1,
+    "water_parks": 0
    },
    "places_fetched": "2026-11-28",
    "season": "summer"
@@ -2556,15 +3260,15 @@
      "air_max_c": 28.6,
      "air_mean_c": 24.9,
      "rain_days": 5,
-     "sea_c": 23.9,
-     "sea_ok": false,
+     "sea_c": 24.0,
+     "sea_ok": true,
      "sun_h": 14.0
     },
     "07": {
      "air_max_c": 30.7,
      "air_mean_c": 26.9,
      "rain_days": 3,
-     "sea_c": 25.5,
+     "sea_c": 25.8,
      "sea_ok": true,
      "sun_h": 13.9
     },
@@ -2572,7 +3276,7 @@
      "air_max_c": 31.6,
      "air_mean_c": 27.4,
      "rain_days": 3,
-     "sea_c": 26.1,
+     "sea_c": 26.4,
      "sea_ok": true,
      "sun_h": 12.8
     },
@@ -2580,14 +3284,14 @@
      "air_max_c": 26.4,
      "air_mean_c": 22.5,
      "rain_days": 7,
-     "sea_c": 25.6,
+     "sea_c": 25.7,
      "sea_ok": true,
      "sun_h": 10.8
     }
    },
    "climate_fetched": "2026-11-28",
-   "lat": 41.9057,
-   "lng": 19.2578,
+   "lat": 41.9115,
+   "lng": 19.2456,
    "name": "Ulcinj / Velika Plaža, Montenegro",
    "places": {
     "doctors_clinics": 1,
@@ -2701,6 +3405,57 @@
     "water_parks": 0
    },
    "places_fetched": "2026-11-26",
+   "season": "summer"
+  },
+  "summer|vourvourou, sithonia, halkidiki": {
+   "climate": {
+    "06": {
+     "air_max_c": 31.0,
+     "air_mean_c": 26.3,
+     "rain_days": 2,
+     "sea_c": 25.6,
+     "sea_ok": true,
+     "sun_h": 14.2
+    },
+    "07": {
+     "air_max_c": 33.1,
+     "air_mean_c": 28.5,
+     "rain_days": 4,
+     "sea_c": 28.6,
+     "sea_ok": true,
+     "sun_h": 13.9
+    },
+    "08": {
+     "air_max_c": 32.5,
+     "air_mean_c": 27.9,
+     "rain_days": 3,
+     "sea_c": 27.9,
+     "sea_ok": true,
+     "sun_h": 12.9
+    },
+    "09": {
+     "air_max_c": 27.6,
+     "air_mean_c": 23.8,
+     "rain_days": 4,
+     "sea_c": 26.2,
+     "sea_ok": true,
+     "sun_h": 11.3
+    }
+   },
+   "climate_fetched": "2026-11-28",
+   "lat": 40.2289,
+   "lng": 23.76,
+   "name": "Vourvourou, Sithonia, Halkidiki",
+   "places": {
+    "doctors_clinics": 0,
+    "hospital_km": 5.6,
+    "hospital_name": "Health Center Agios Nikolaos",
+    "paediatric": 0,
+    "pharmacies": 0,
+    "playgrounds": 0,
+    "water_parks": 0
+   },
+   "places_fetched": "2026-11-28",
    "season": "summer"
   },
   "winter|bansko, bulgaria": {
@@ -3255,49 +4010,49 @@
   "winter|razlog (bansko area), bulgaria": {
    "climate": {
     "01": {
-     "air_max_c": 7.5,
-     "air_mean_c": 1.6,
-     "air_min_c": -3.1,
-     "snow_depth_cm": 15,
-     "snow_sure_pct": 24,
+     "air_max_c": 6.6,
+     "air_mean_c": 0.7,
+     "air_min_c": -4.0,
+     "snow_depth_cm": 14,
+     "snow_sure_pct": 23,
      "snowfall_cm": 20
     },
     "02": {
-     "air_max_c": 9.0,
-     "air_mean_c": 2.9,
-     "air_min_c": -2.1,
-     "snow_depth_cm": 5,
+     "air_max_c": 8.2,
+     "air_mean_c": 2.0,
+     "air_min_c": -2.9,
+     "snow_depth_cm": 6,
      "snow_sure_pct": 0,
      "snowfall_cm": 11
     },
     "03": {
-     "air_max_c": 13.4,
-     "air_mean_c": 6.2,
-     "air_min_c": 0.3,
+     "air_max_c": 12.5,
+     "air_mean_c": 5.4,
+     "air_min_c": -0.6,
      "snow_depth_cm": 1,
      "snow_sure_pct": 0,
      "snowfall_cm": 3
     },
     "11": {
-     "air_max_c": 12.6,
-     "air_mean_c": 6.9,
-     "air_min_c": 2.5,
+     "air_max_c": 11.7,
+     "air_mean_c": 6.1,
+     "air_min_c": 1.7,
      "snow_depth_cm": 2,
      "snow_sure_pct": 0,
      "snowfall_cm": 12
     },
     "12": {
-     "air_max_c": 9.2,
-     "air_mean_c": 3.3,
-     "air_min_c": -0.9,
+     "air_max_c": 8.3,
+     "air_mean_c": 2.4,
+     "air_min_c": -1.7,
      "snow_depth_cm": 14,
-     "snow_sure_pct": 12,
+     "snow_sure_pct": 9,
      "snowfall_cm": 14
     }
    },
-   "climate_fetched": "2026-11-26",
-   "lat": 41.886,
-   "lng": 23.462,
+   "climate_fetched": "2026-11-28",
+   "lat": 41.8607,
+   "lng": 23.4157,
    "name": "Razlog (Bansko area), Bulgaria",
    "places": {
     "doctors_clinics": 0,
@@ -3377,49 +4132,49 @@
   "winter|stara planina, serbia": {
    "climate": {
     "01": {
-     "air_max_c": -0.8,
-     "air_mean_c": -4.6,
-     "air_min_c": -8.0,
+     "air_max_c": -0.1,
+     "air_mean_c": -3.9,
+     "air_min_c": -7.2,
      "snow_depth_cm": 8,
      "snow_sure_pct": 0,
      "snowfall_cm": 21
     },
     "02": {
-     "air_max_c": 0.6,
-     "air_mean_c": -3.4,
-     "air_min_c": -7.0,
+     "air_max_c": 1.3,
+     "air_mean_c": -2.7,
+     "air_min_c": -6.3,
      "snow_depth_cm": 5,
      "snow_sure_pct": 0,
-     "snowfall_cm": 17
+     "snowfall_cm": 16
     },
     "03": {
-     "air_max_c": 5.7,
-     "air_mean_c": 0.9,
-     "air_min_c": -3.0,
+     "air_max_c": 6.4,
+     "air_mean_c": 1.6,
+     "air_min_c": -2.3,
      "snow_depth_cm": 1,
      "snow_sure_pct": 0,
-     "snowfall_cm": 13
+     "snowfall_cm": 12
     },
     "11": {
-     "air_max_c": 4.0,
-     "air_mean_c": 0.4,
-     "air_min_c": -2.7,
+     "air_max_c": 4.7,
+     "air_mean_c": 1.1,
+     "air_min_c": -2.0,
      "snow_depth_cm": 4,
      "snow_sure_pct": 0,
      "snowfall_cm": 35
     },
     "12": {
-     "air_max_c": 0.3,
-     "air_mean_c": -3.1,
-     "air_min_c": -5.8,
+     "air_max_c": 1.0,
+     "air_mean_c": -2.4,
+     "air_min_c": -5.1,
      "snow_depth_cm": 7,
      "snow_sure_pct": 3,
      "snowfall_cm": 30
     }
    },
-   "climate_fetched": "2026-11-26",
-   "lat": 43.373,
-   "lng": 22.612,
+   "climate_fetched": "2026-11-28",
+   "lat": 43.3681,
+   "lng": 22.5945,
    "name": "Stara Planina, Serbia",
    "places": {
     "doctors_clinics": 0,

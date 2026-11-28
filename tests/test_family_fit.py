@@ -1,6 +1,8 @@
 """Family Fit on the facts the detail-page enrichment collects (no network, no db): half board
 offered, free-child age limits, beachfront / pebbles, separate bedroom from the room name,
 adults-only, and the tier calibration (confirmed → Great, unknown must → capped, stated → ≤79)."""
+import contextlib
+import io
 import unittest
 from datetime import date, timedelta
 from pathlib import Path
@@ -227,3 +229,11 @@ class Tiers(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OnlyFlag(unittest.TestCase):
+    def test_unknown_source_is_refused_before_any_work(self):
+        from trips import run
+        with self.assertRaises(SystemExit) as e, contextlib.redirect_stderr(io.StringIO()):
+            run.main(["--only", "no_such_source"])
+        self.assertEqual(e.exception.code, 2)

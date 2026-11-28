@@ -189,7 +189,11 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true")
     ap.add_argument("--db", default="data/trips.db")
+    ap.add_argument("--only", default="", help="comma-separated source modules to fetch, e.g. it_hotels,tr_more")
     args = ap.parse_args(argv)
+    only = {x.strip() for x in args.only.split(",") if x.strip()}
+    if unknown := only - {m.__name__.rsplit(".", 1)[-1] for m in AUTO_SOURCES}:
+        ap.error(f"unknown source(s): {', '.join(sorted(unknown))}")
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     cfg = load_config()
     if (n := drop_excluded_pages(cfg)):
@@ -214,6 +218,8 @@ def main(argv=None) -> int:
         added_all: list[dict] = []
         photos: dict[str, str] = {}        # known hotel id -> photo of an agency card folded into it
         for src in AUTO_SOURCES:
+            if only and src.__name__.rsplit(".", 1)[-1] not in only:
+                continue
             s = session()
             auto_hotels, auto_offers = [], []
             with hl.track(getattr(src, "SOURCE", src.__name__), s) as st:   # a crashing source can't stop the run
@@ -249,7 +255,7 @@ def main(argv=None) -> int:
     new = sum(db.add_sighting(con, o) for o in sightings) \
         + sum(db.add_sighting(con, o, live=True) for o in auto_sightings)
     new_camps = []
-    if not args.offline:
+    if not args.offline and not args.only:
         names = {hid: h["name"] for hid, h in db.hotels(con).items()}
         s, camps = session(), []
         with hl.track(hotel_direct.SOURCE, s) as st:
@@ -273,6 +279,8 @@ def main(argv=None) -> int:
     log.info("%d offers (%d new sightings), %d fit the family, %d alerts, digest: %s",
              len(items), new, shown, len(alerts), result)
     if args.offline:
+        return 0
+    if args.only:   # a partial run: don't overwrite the full run's health report
         return 0
     report = hl.write("docs/health.json")   # + data/health-history.json (last runs, for the 7-run average)
     # 3 = finished, but a source crashed / was blocked / suddenly returned 0. run_local.ps1 still publishes.
