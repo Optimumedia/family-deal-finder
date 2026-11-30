@@ -288,7 +288,9 @@ def check_geo(items, hotels, cfg, today):
             if b and lat is not None and lng is not None and not (b[0] <= lat <= b[1] and b[2] <= lng <= b[3]):
                 box.append(_ex(it, lat=lat, lng=lng, country=exp or c))
         dm = (it.get("family") or {}).get("drive_minutes")
-        if dm and dm > limit and not h.get("direct_flight_skp"):
+        lim = max(limit, reach.get("max_drive_minutes", 300)
+                  + reach.get("country_tolerance_minutes", {}).get((h.get("country") or "").upper(), 0))
+        if dm and dm > lim and not h.get("direct_flight_skp"):
             far_areas[str(it.get("area"))].append(it)
     for area, its in sorted(far_areas.items(), key=lambda kv: -len(kv[1])):
         dm = round(max((i.get("family") or {}).get("drive_minutes") or 0 for i in its))

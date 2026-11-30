@@ -156,6 +156,12 @@ class Countries(unittest.TestCase):
         w = fit({**winter(separate_bedroom=True), "country": "BG"}, offer(board="SC", room="Apartment"))
         self.assertFalse(any("rule)" in x for x in w["failed"]))
 
+    def test_montenegro_is_borderline_not_out(self):
+        me = {**summer(), "country": "ME", "border": True}
+        self.assertEqual(state(fit(me, offer(), drive=441), "reach"), "unknown")       # Becici: borderline
+        self.assertEqual(state(fit({**me, "country": "GR"}, offer(), drive=441), "reach"), "no")
+        self.assertEqual(state(fit(me, offer(), drive=500), "reach"), "no")            # still a ceiling
+
     def test_pages_skipped(self):
         cfg = {"summer": {"exclude_countries": ["AL"]}, "winter": {},
                "sources": {"x": {"pages": [{"country": "AL", "season": "summer"}, {"country": "ME"},

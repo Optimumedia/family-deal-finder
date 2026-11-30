@@ -693,7 +693,9 @@ function pass(h, f, skip){
   if (season === 'short' && !short.has(h.id)) return false;
   if (!f.out && h.excluded && season !== 'short') return false;
   for (const k of ['family','deal','ending','hb','noboard']) if (k !== skip && f[k] && !tests[k](h)) return false;
-  if (skip !== 'drive' && f.drive < 360 && !h.flight && h.best.family.drive_minutes != null && h.best.family.drive_minutes > f.drive) return false;
+  // at the default the rules decide: a country we chose to allow further (Montenegro) stays in as borderline
+  const ruleOk = f.drive === DRIVE_DEFAULT && (h.best.family.checklist || []).some(c => c.key === 'reach' && c.state !== 'no');
+  if (skip !== 'drive' && f.drive < 360 && !h.flight && !ruleOk && h.best.family.drive_minutes != null && h.best.family.drive_minutes > f.drive) return false;
   if (skip !== 'kind' && !f.kinds.includes(h.kind)) return false;
   if (skip !== 'area' && f.areas.includes(areaOf(h))) return false;
   if (f.q.length && !f.q.every(w => h.txt.includes(w))) return false;
@@ -893,7 +895,7 @@ function render(){
   $$('.sorts button').forEach(b => b.setAttribute('aria-pressed', b.dataset.sort === sort));
   $$('.views button').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === view));
   $$('.pmode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.pmode === pmode));
-  $('#drive-t').textContent = f.drive >= 360 ? 'any' : hm(f.drive) + (f.drive > LIMIT ? ' (incl. borderline)' : '');
+  $('#drive-t').textContent = f.drive >= 360 ? 'any' : hm(f.drive) + (f.drive > LIMIT ? ' (incl. borderline)' : '') + (f.drive === DRIVE_DEFAULT ? ', Montenegro further' : '');
 
   // counts per option (what you'd get if you ticked it)
   const base = HOTELS.filter(h => pass(h, {...f, family:false, deal:false, ending:false, hb:false, noboard:false}));

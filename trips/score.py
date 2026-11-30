@@ -151,7 +151,8 @@ def family_fit(hotel: dict, offer: dict, cfg: dict, drive_min: float | None) -> 
         reach = None
     elif total_drive <= limit:
         reach = True
-    elif total_drive <= limit + reach_cfg.get("tolerance_minutes", 0):
+    elif total_drive <= limit + max(reach_cfg.get("tolerance_minutes", 0),
+                                    reach_cfg.get("country_tolerance_minutes", {}).get((hotel.get("country") or "").upper(), 0)):
         reach = None            # borderline: the free router is conservative — check the real route
     else:
         reach = False

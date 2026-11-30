@@ -25,6 +25,9 @@ border_buffer_minutes = 30
 # Up to this much over the limit counts as "borderline — check the route",
 # not as "doesn't fit". Beyond it the hotel is excluded.
 tolerance_minutes = 45
+# Countries allowed a wider borderline band (the family chose to consider them).
+# Montenegro coast: router says 6h20-7h20 incl. border, real drive ~5h30-6h.
+country_tolerance_minutes = { ME = 180 }
 
 [summer]
 # Hard rules for the summer (beach) season.
