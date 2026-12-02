@@ -28,7 +28,7 @@ import requests
 
 log = logging.getLogger(__name__)
 PLACES_URL = "https://places.googleapis.com/v1/places:searchText"
-FIELDS = "places.displayName,places.rating,places.userRatingCount,places.location,places.id"
+FIELDS = "places.displayName,places.rating,places.userRatingCount,places.location,places.id,places.websiteUri,places.types"
 USER_AGENT = "family-deal-finder/0.1 (personal, low-volume trip planner)"
 DEFAULTS = {"min_5": 4.3, "min_10": 8.2, "min_reviews": 10, "budget": 50, "refresh_days": 60,
             "max_km": 15, "cache": "data/ratings_cache.json", "enabled": True}
@@ -81,6 +81,9 @@ def match(hotel: dict, place: dict, st: dict) -> bool:
     a, b = _norm(hotel.get("name", "")), _norm((place.get("displayName") or {}).get("text", ""))
     if not a or not b or len(a & b) / min(len(a), len(b)) < 0.67:
         return False
+    types = place.get("types")
+    if types is not None and "lodging" not in types:   # "Mesut" the hotel, not Mesut the pide restaurant
+        return False
     loc = place.get("location") or {}
     if hotel.get("lat") is None or "latitude" not in loc:
         return True
@@ -109,13 +112,19 @@ def lookup_google(hotel: dict, key: str, st: dict, post=None) -> dict | None:
     r.raise_for_status()
     for p in r.json().get("places", []):
         if match(hotel, p, st) and p.get("rating") is not None:
-            return {"source": "Google", "score": float(p["rating"]), "scale": 5, "count": p.get("userRatingCount"),
-                    "place_id": p.get("id")}
+            out = {"source": "Google", "score": float(p["rating"]), "scale": 5, "count": p.get("userRatingCount"),
+                   "place_id": p.get("id"), "name": (p.get("displayName") or {}).get("text")}
+            if p.get("websiteUri"):
+                out["website"] = p["websiteUri"]        # the hotel's own site: photos.py reads its og:image
+            return out
     return None
 
 
-def apply(hotels: dict[str, dict], cfg: dict, today: date, offline: bool = False, post=None) -> dict:
-    """Attach cached / looked-up Google ratings to hotel["family"]["ratings"]. Returns run stats."""
+def apply(hotels: dict[str, dict], cfg: dict, today: date, offline: bool = False, post=None,
+          need_website: set[str] | None = None) -> dict:
+    """Attach cached / looked-up Google ratings to hotel["family"]["ratings"]. Returns run stats.
+    Hotels in `need_website` (no photo yet) whose cached answer predates the website field are
+    looked up again first, so photos.py can read the hotel's own site."""
     st = settings(cfg)
     stats = {"looked_up": 0, "found": 0, "from_cache": 0, "skipped_no_key": False}
     if not st["enabled"]:
@@ -125,7 +134,7 @@ def apply(hotels: dict[str, dict], cfg: dict, today: date, offline: bool = False
     key = _key(cfg)
     stats["skipped_no_key"] = not key
     fresh_after = (today - timedelta(days=st["refresh_days"])).isoformat()
-    todo = []
+    todo, first, later = [], [], []
     for hid, h in hotels.items():
         c = cache.get(hid)
         if c and c.get("rating"):
@@ -133,6 +142,11 @@ def apply(hotels: dict[str, dict], cfg: dict, today: date, offline: bool = False
             stats["from_cache"] += 1
         if not c or c.get("checked", "") < fresh_after:
             todo.append(hid)
+        elif need_website and hid in need_website and c.get("rating") and "website" not in c["rating"]                 and not c.get("website_checked"):
+            first.append(hid)
+        elif c and c.get("rating") and "name" not in c["rating"]:
+            later.append(hid)                          # matched before the lodging check: re-check
+    todo = first + todo + later
     if key and not offline:
         for hid in todo[: st["budget"]]:
             h = hotels[hid]
@@ -142,15 +156,28 @@ def apply(hotels: dict[str, dict], cfg: dict, today: date, offline: bool = False
                 log.warning("ratings: Google lookup failed for %s: %s", h.get("name"), e)
                 break                                  # quota / key problem: stop for this run
             stats["looked_up"] += 1
-            cache[hid] = {"checked": today.isoformat(), "rating": rating}
+            if rating is None and hid in first:       # a website re-check that missed: keep the old rating
+                cache[hid]["website_checked"] = True
+                continue
+            cache[hid] = {"checked": today.isoformat(), "rating": rating, "website_checked": True}
             if rating:
                 stats["found"] += 1
                 _attach(h, rating)
+            elif hid in later:                        # the old match was wrong: drop what the cache attached
+                fam = h.get("family") or {}
+                fam["ratings"] = [r for r in fam.get("ratings", []) if r.get("source") != "Google"]
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
     log.info("ratings: %d looked up (%d found), %d from cache%s", stats["looked_up"], stats["found"],
              stats["from_cache"], " — no Google key, lookups skipped" if not key else "")
     return stats
+
+
+def websites(cfg: dict) -> dict[str, str]:
+    """{hotel id: the hotel's own website} from the ratings cache (Google's websiteUri)."""
+    cache = _load(Path(settings(cfg)["cache"]))
+    return {hid: c["rating"]["website"] for hid, c in cache.items()
+            if (c.get("rating") or {}).get("website", "").startswith(("https://", "http://"))}
 
 
 def _attach(hotel: dict, rating: dict) -> None:

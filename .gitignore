@@ -23,3 +23,4 @@ data/*.bak*
 data/geocode_cache.json.bak*
 data/geocode_cache.json
 data/ratings_cache.json
+data/photo_cache.json

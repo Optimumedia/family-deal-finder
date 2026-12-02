@@ -20,7 +20,7 @@ $settings = New-ScheduledTaskSettingsSet `
     -StartWhenAvailable `
     -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
     -MultipleInstances IgnoreNew `
-    -ExecutionTimeLimit (New-TimeSpan -Hours 1)
+    -ExecutionTimeLimit (New-TimeSpan -Hours 3)   # a full run takes ~1h40
 
 foreach ($t in @(@{Name = "Family Deal Finder - midday"; At = "13:00"}, @{Name = "Family Deal Finder - evening"; At = "17:30"})) {
     $trigger = New-ScheduledTaskTrigger -Daily -At $t.At

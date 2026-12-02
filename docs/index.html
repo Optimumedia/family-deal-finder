@@ -390,8 +390,11 @@ dialog.drawer[open]{display:flex;flex-direction:column;animation:slidein .28s cu
   .tray .names{display:none}
   .tab{padding:11px 10px;font-size:14px}.tab .n{display:none}
   .note .leg{display:none}
+  .note:not(.open) .basis{display:none}
+  .note .basis-tg{display:inline;background:none;border:0;padding:0;margin-left:4px;font:inherit;color:var(--teal-d);text-decoration:underline;cursor:pointer}
   .ins p{text-align:left}
 }
+.basis-tg{display:none}
 .ftoggle{display:none}
 main,.rhead > div,.mid{min-width:0}
 .sorts{max-width:100%;overflow-x:auto}
@@ -534,7 +537,7 @@ main,.rhead > div,.mid{min-width:0}
       </div>
     </div>
     <div class="sr" id="live" role="status" aria-live="polite"></div>
-    <div class="note" id="note"><svg class="i"><use href="#i-info"/></svg><div class="note-b"><div id="note-t"></div><div class="basis" id="basis"></div></div></div>
+    <div class="note" id="note"><svg class="i"><use href="#i-info"/></svg><div class="note-b"><div id="note-t"></div><button type="button" class="basis-tg" id="basis-tg" aria-expanded="false" aria-controls="basis">What the price badges mean</button><div class="basis" id="basis"></div></div></div>
     <section class="picks" id="picks" aria-labelledby="picks-h" hidden></section>
     <details class="news" id="news" hidden><summary><h2 id="news-h">What's new</h2></summary><ul id="news-l"></ul></details>
     <div class="list" id="list"></div>
@@ -1351,6 +1354,7 @@ $('.tabs').addEventListener('keydown', e => {
 });
 $$('.sorts button').forEach(b => b.addEventListener('click', () => { if (sort === b.dataset.sort) return; sort = b.dataset.sort; store.set('sort', sort); shown = 30; render(); writeURL(true); }));
 $$('.views button').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
+$('#basis-tg').addEventListener('click', e => { const open = $('#note').classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', open); e.currentTarget.textContent = open ? 'Hide' : 'What the price badges mean'; });
 function clearRows(){ rowCache.clear(); listSig = ''; picksSig = null; }
 function setPmode(m){ if (pmode === m) return; pmode = m; store.set('pmode', pmode); clearRows(); render(); writeURL(false);
   $('#live').textContent = m === 'night' ? 'Prices now shown per night' : 'Prices now shown for the whole stay'; }

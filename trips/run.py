@@ -13,7 +13,7 @@ import tomllib
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
-from . import conditions, db, dedupe, digest, enrich, family_prices, flights, geo, geocode, health, ratings, score, validate
+from . import conditions, db, dedupe, digest, enrich, family_prices, flights, geo, geocode, health, photos, ratings, score, validate
 from .http import PoliteSession
 from .sources import bg_more, bgski, charters, flight_hotels, gr_apartments, gr_hotel_prices, hotel_direct, it_hotels, kopaonik, manual, me_coast, micazu, mk_agencies, mk_local, oliverstravels, olympic, rentals, rs_agencies, tr_more, travelland, winter_more
 
@@ -58,7 +58,11 @@ def drop_excluded_pages(cfg: dict) -> int:
 def build(con, cfg: dict, today: date, offline: bool = False) -> tuple[list[dict], list[dict]]:
     hotels = db.hotels(con)
     geocode.apply(hotels, cfg, today, offline=offline)   # hotel-level pins (off unless [geocode] enabled)
-    ratings.apply(hotels, cfg, today, offline=offline)   # Google rating via the official Places API (needs a key)
+    photo = db.images(con)
+    no_photo = {hid for hid, h in hotels.items() if not (h.get("image") or photo.get(hid))}
+    ratings.apply(hotels, cfg, today, offline=offline,   # Google rating via the official Places API (needs a key)
+                  need_website=no_photo)
+    photos.apply(hotels, no_photo, cfg, today, offline=offline)   # else the hotel's own site's preview photo
     offers = db.offers(con)
     flights.apply(hotels, cfg, offers)                   # direct SKP flight to an airport near the hotel, in the trip month
     home = (cfg["family"]["home_lat"], cfg["family"]["home_lng"])
@@ -66,7 +70,6 @@ def build(con, cfg: dict, today: date, offline: bool = False) -> tuple[list[dict
         else geo.drive_minutes(con, hotels, home)
     estimated = set() if offline else set(geo.last_estimated)
     lim = validate.limits(cfg)
-    photos = db.images(con)
     camps = db.campaigns(con, since=(today - timedelta(days=3)).isoformat())
     items, alerts = [], []
     for o in offers:
@@ -88,7 +91,7 @@ def build(con, cfg: dict, today: date, offline: bool = False) -> tuple[list[dict
             "season": h["season"], "lat": h.get("lat"), "lng": h.get("lng"), "notes": h.get("notes"),
             "flight": h.get("flight"),
             "drive_estimate": h["id"] in estimated,   # straight-line guess: the router was down this run
-            "image": h.get("image") or photos.get(h["id"]),
+            "image": h.get("image") or photo.get(h["id"]),
             "source": o["source"], "url": o["url"], "check_in": o["check_in"], "nights": o["nights"],
             "board": o["board"], "room": o["room"], "occupancy": o["occupancy"],
             "price_eur": now["price_eur"], "was_eur": now.get("was_eur"), "discount_label": now.get("discount_label"),
@@ -216,7 +219,7 @@ def main(argv=None) -> int:
         # its price history is under (curated first in line, so curated still wins)
         known = list(curated) + [h for hid, h in db.hotels(con).items() if hid not in curated_ids]
         added_all: list[dict] = []
-        photos: dict[str, str] = {}        # known hotel id -> photo of an agency card folded into it
+        folded_photos: dict[str, str] = {}        # known hotel id -> photo of an agency card folded into it
         for src in AUTO_SOURCES:
             if only and src.__name__.rsplit(".", 1)[-1] not in only:
                 continue
@@ -228,7 +231,7 @@ def main(argv=None) -> int:
             for h in auto_hotels:
                 if validate.bad_image(h):
                     h["image"] = None
-            added = dedupe.merge_auto_v2(known, auto_hotels, auto_offers, photos)  # + earlier sources, + DB
+            added = dedupe.merge_auto_v2(known, auto_hotels, auto_offers, folded_photos)  # + earlier sources, + DB
             added_all += added
             ids = {k["id"] for k in known}
             known += [h for h in added if h["id"] not in ids]
@@ -243,7 +246,7 @@ def main(argv=None) -> int:
         for h in known:
             if h["id"] not in curated_ids:
                 db.upsert_hotel(con, h)
-        for hid, url in photos.items():
+        for hid, url in folded_photos.items():
             db.save_image(con, hid, url, today.isoformat())
     for h in curated:                      # curated facts always win
         db.upsert_hotel(con, h)
