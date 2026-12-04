@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04T14:08",
- "started": "2026-12-04T13:00:02",
- "duration_s": 4083.9,
+ "generated": "2026-12-04T18:40",
+ "started": "2026-12-04T17:30:02",
+ "duration_s": 4216.6,
  "status": "fail",
  "failed_sources": [
   "Kajak.mk",
@@ -9,7 +9,7 @@
  ],
  "problems": [
   "ArgusTours: 2 page(s) failed",
-  "Kajak.mk returned 0 offers today (usually ~65); the page layout may have changed",
+  "Kajak.mk returned 0 offers today (usually ~52); the page layout may have changed",
   "Micazu (owner) refused us today (bot wall or robots.txt), 0 offers (Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/)",
   "Hotel website: blocked part-way"
  ],
@@ -23,8 +23,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 147.4,
-   "avg_offers_7": 71.1,
+   "duration_s": 141.3,
+   "avg_offers_7": 71.0,
    "messages": []
   },
   {
@@ -36,8 +36,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 334.5,
-   "avg_offers_7": 126.4,
+   "duration_s": 338.0,
+   "avg_offers_7": 127.3,
    "messages": []
   },
   {
@@ -49,7 +49,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 48.4,
+   "duration_s": 40.8,
    "avg_offers_7": 27.0,
    "messages": []
   },
@@ -62,7 +62,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 401.9,
+   "duration_s": 377.6,
    "avg_offers_7": 24.0,
    "messages": []
   },
@@ -75,8 +75,8 @@
    "offers_rejected": 2,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 74.6,
-   "avg_offers_7": 51.1,
+   "duration_s": 73.5,
+   "avg_offers_7": 52.7,
    "messages": []
   },
   {
@@ -88,8 +88,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 81.3,
-   "avg_offers_7": 158.3,
+   "duration_s": 82.5,
+   "avg_offers_7": 158.7,
    "messages": []
   },
   {
@@ -101,8 +101,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 95.5,
-   "avg_offers_7": 57.0,
+   "duration_s": 99.7,
+   "avg_offers_7": 60.6,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
     "ArgusTours Thassos skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/tasos-hoteli-sopstveni-prevoz-2027"
@@ -113,12 +113,12 @@
    "status": "ok",
    "pages_fetched": 52,
    "not_modified": 0,
-   "offers_parsed": 33,
+   "offers_parsed": 34,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 421.3,
-   "avg_offers_7": 24.8,
+   "duration_s": 421.5,
+   "avg_offers_7": 26.4,
    "messages": []
   },
   {
@@ -126,12 +126,12 @@
    "status": "ok",
    "pages_fetched": 100,
    "not_modified": 0,
-   "offers_parsed": 152,
+   "offers_parsed": 155,
    "offers_rejected": 18,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 773.5,
-   "avg_offers_7": 115.2,
+   "duration_s": 806.9,
+   "avg_offers_7": 122.6,
    "messages": []
   },
   {
@@ -143,8 +143,8 @@
    "offers_rejected": 4,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 284.2,
-   "avg_offers_7": 42.2,
+   "duration_s": 280.6,
+   "avg_offers_7": 48.2,
    "messages": []
   },
   {
@@ -156,8 +156,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 130.2,
-   "avg_offers_7": 65.0,
+   "duration_s": 129.9,
+   "avg_offers_7": 52.0,
    "messages": []
   },
   {
@@ -169,8 +169,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 447.8,
-   "avg_offers_7": 18.2,
+   "duration_s": 451.6,
+   "avg_offers_7": 18.4,
    "messages": []
   },
   {
@@ -179,11 +179,11 @@
    "pages_fetched": 16,
    "not_modified": 0,
    "offers_parsed": 9,
-   "offers_rejected": 1,
+   "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 135.0,
-   "avg_offers_7": 11.0,
+   "duration_s": 119.4,
+   "avg_offers_7": 10.3,
    "messages": []
   },
   {
@@ -204,15 +204,17 @@
   {
    "name": "Plan A Travel (Montenegro)",
    "status": "ok",
-   "pages_fetched": 15,
+   "pages_fetched": 16,
    "not_modified": 0,
-   "offers_parsed": 14,
+   "offers_parsed": 16,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 122.5,
-   "avg_offers_7": 12.0,
-   "messages": []
+   "duration_s": 138.6,
+   "avg_offers_7": 12.7,
+   "messages": [
+    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   ]
   },
   {
    "name": "Bee Travel (hotel only)",
@@ -223,11 +225,9 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 92.4,
+   "duration_s": 85.3,
    "avg_offers_7": 7.0,
-   "messages": [
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-   ]
+   "messages": []
   },
   {
    "name": "Oliver's Travels",
@@ -238,8 +238,8 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 8.0,
-   "avg_offers_7": 7.1,
+   "duration_s": 9.7,
+   "avg_offers_7": 8.4,
    "messages": []
   },
   {
@@ -251,7 +251,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 22.2,
+   "duration_s": 22.3,
    "avg_offers_7": 18.0,
    "messages": []
   },
@@ -264,8 +264,8 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 8.8,
-   "avg_offers_7": 0.3,
+   "duration_s": 9.9,
+   "avg_offers_7": 0.1,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
    ]
@@ -275,25 +275,25 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 878,
+   "offers_parsed": 884,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 92.8,
-   "avg_offers_7": 685.9,
+   "duration_s": 100.2,
+   "avg_offers_7": 741.0,
    "messages": []
   },
   {
    "name": "Hotel website",
    "status": "partial",
    "pages_fetched": 19,
-   "not_modified": 2,
+   "not_modified": 4,
    "offers_parsed": 18,
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 183.4,
-   "avg_offers_7": 32.4,
+   "duration_s": 184.4,
+   "avg_offers_7": 30.1,
    "messages": [
     "hotel site https://www.acrotel.gr/promotions-offers/ blocked us, skipping (not getting around it): 403 bot challenge at https://www.acrotel.gr/promotions-offers/"
    ]
@@ -316,12 +316,6 @@
    "rejected": 4,
    "reasons": {
     "duplicate": 4
-   }
-  },
-  "Halo Oglasi (owner)": {
-   "rejected": 1,
-   "reasons": {
-    "duplicate": 1
    }
   },
   "Oliver's Travels": {
