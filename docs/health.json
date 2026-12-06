@@ -1,15 +1,16 @@
 {
- "generated": "2026-12-05T21:33",
- "started": "2026-12-05T15:02:29",
- "duration_s": 23441.4,
+ "generated": "2026-12-06T14:27",
+ "started": "2026-12-06T13:15:45",
+ "duration_s": 4325.6,
  "status": "fail",
  "failed_sources": [
   "Kajak.mk",
   "Micazu (owner)"
  ],
  "problems": [
+  "AtlantiS (MK): 1 page(s) failed",
   "ArgusTours: 2 page(s) failed",
-  "Kajak.mk returned 0 offers today (usually ~43); the page layout may have changed",
+  "Kajak.mk returned 0 offers today (usually ~37); the page layout may have changed",
   "Micazu (owner) refused us today (bot wall or robots.txt), 0 offers (Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/)",
   "Hotel website: blocked part-way"
  ],
@@ -19,12 +20,12 @@
    "status": "ok",
    "pages_fetched": 18,
    "not_modified": 0,
-   "offers_parsed": 70,
+   "offers_parsed": 71,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 139.4,
-   "avg_offers_7": 71.0,
+   "duration_s": 151.8,
+   "avg_offers_7": 70.9,
    "messages": []
   },
   {
@@ -36,22 +37,28 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 334.6,
-   "avg_offers_7": 127.9,
+   "duration_s": 331.1,
+   "avg_offers_7": 128.6,
    "messages": []
   },
   {
    "name": "AtlantiS (MK)",
-   "status": "ok",
-   "pages_fetched": 4,
+   "status": "partial",
+   "pages_fetched": 3,
    "not_modified": 0,
-   "offers_parsed": 27,
+   "offers_parsed": 19,
    "offers_rejected": 0,
    "blocked": 0,
-   "errors": 0,
-   "duration_s": 42.2,
+   "errors": 1,
+   "duration_s": 243.8,
    "avg_offers_7": 27.0,
-   "messages": []
+   "messages": [
+    "request failed (1): HTTPSConnectionPool(host='www.atlantis.mk', port=443): Read timed out. (read timeout=30)",
+    "request failed (2): HTTPSConnectionPool(host='www.atlantis.mk', port=443): Read timed out. (read timeout=30)",
+    "request failed (3): HTTPSConnectionPool(host='www.atlantis.mk', port=443): Read timed out. (read timeout=30)",
+    "AtlantiS Bansko, Bulgaria skipped: gave up after retries: https://www.atlantis.mk/hotels/bansko?PartialGuid=1f54d4c1-4682-415e-a6b3-854b99efbc22",
+    "request failed (1): HTTPSConnectionPool(host='atlantisonline.mk', port=443): Read timed out. (read timeout=30)"
+   ]
   },
   {
    "name": "BulgariaSki",
@@ -62,7 +69,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 395.6,
+   "duration_s": 397.4,
    "avg_offers_7": 24.0,
    "messages": []
   },
@@ -75,8 +82,8 @@
    "offers_rejected": 2,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 74.0,
-   "avg_offers_7": 54.3,
+   "duration_s": 74.8,
+   "avg_offers_7": 55.7,
    "messages": []
   },
   {
@@ -88,8 +95,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 77.9,
-   "avg_offers_7": 156.0,
+   "duration_s": 81.6,
+   "avg_offers_7": 153.3,
    "messages": []
   },
   {
@@ -101,8 +108,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 104.3,
-   "avg_offers_7": 63.0,
+   "duration_s": 98.7,
+   "avg_offers_7": 64.7,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
     "ArgusTours Thassos skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/tasos-hoteli-sopstveni-prevoz-2027"
@@ -117,8 +124,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 401.8,
-   "avg_offers_7": 27.7,
+   "duration_s": 417.4,
+   "avg_offers_7": 28.6,
    "messages": []
   },
   {
@@ -126,12 +133,12 @@
    "status": "ok",
    "pages_fetched": 100,
    "not_modified": 0,
-   "offers_parsed": 164,
-   "offers_rejected": 23,
+   "offers_parsed": 147,
+   "offers_rejected": 20,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 805.2,
-   "avg_offers_7": 128.0,
+   "duration_s": 810.2,
+   "avg_offers_7": 133.1,
    "messages": []
   },
   {
@@ -143,12 +150,9 @@
    "offers_rejected": 4,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 19459.3,
-   "avg_offers_7": 52.2,
-   "messages": [
-    "request failed (1): HTTPSConnectionPool(host='grckainfo.com', port=443): Max retries exceeded with url: /en/accommodation/royal-paradise-beach-resort-and-spa/4378/ (Caused by NameResolutionError(\"HTTPSConnection(host='grckainfo.com', port=443): Failed to resolve 'grckainfo.com' ([Errno 11001] getadd",
-    "request failed (2): HTTPSConnectionPool(host='grckainfo.com', port=443): Max retries exceeded with url: /en/accommodation/royal-paradise-beach-resort-and-spa/4378/ (Caused by NameResolutionError(\"HTTPSConnection(host='grckainfo.com', port=443): Failed to resolve 'grckainfo.com' ([Errno 11001] getadd"
-   ]
+   "duration_s": 277.1,
+   "avg_offers_7": 55.0,
+   "messages": []
   },
   {
    "name": "Kajak.mk",
@@ -159,8 +163,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 118.0,
-   "avg_offers_7": 43.3,
+   "duration_s": 139.6,
+   "avg_offers_7": 37.1,
    "messages": []
   },
   {
@@ -172,8 +176,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 448.9,
-   "avg_offers_7": 18.5,
+   "duration_s": 460.5,
+   "avg_offers_7": 18.6,
    "messages": []
   },
   {
@@ -185,8 +189,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 135.2,
-   "avg_offers_7": 10.0,
+   "duration_s": 132.2,
+   "avg_offers_7": 9.8,
    "messages": []
   },
   {
@@ -213,8 +217,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 126.5,
-   "avg_offers_7": 13.5,
+   "duration_s": 126.6,
+   "avg_offers_7": 14.0,
    "messages": []
   },
   {
@@ -226,9 +230,11 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 93.6,
+   "duration_s": 95.7,
    "avg_offers_7": 7.0,
-   "messages": []
+   "messages": [
+    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   ]
   },
   {
    "name": "Oliver's Travels",
@@ -239,7 +245,7 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 8.4,
+   "duration_s": 6.8,
    "avg_offers_7": 9.0,
    "messages": []
   },
@@ -252,7 +258,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 20.8,
+   "duration_s": 23.6,
    "avg_offers_7": 18.0,
    "messages": []
   },
@@ -265,7 +271,7 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 8.0,
+   "duration_s": 9.8,
    "avg_offers_7": 0.0,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
@@ -276,15 +282,13 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 892,
+   "offers_parsed": 868,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 105.8,
-   "avg_offers_7": 796.1,
-   "messages": [
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-   ]
+   "duration_s": 97.1,
+   "avg_offers_7": 852.0,
+   "messages": []
   },
   {
    "name": "Hotel website",
@@ -295,8 +299,8 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 188.3,
-   "avg_offers_7": 27.0,
+   "duration_s": 177.3,
+   "avg_offers_7": 23.9,
    "messages": [
     "hotel site https://www.acrotel.gr/promotions-offers/ blocked us, skipping (not getting around it): 403 bot challenge at https://www.acrotel.gr/promotions-offers/"
    ]
@@ -310,9 +314,9 @@
    }
   },
   "Grčka Info": {
-   "rejected": 23,
+   "rejected": 20,
    "reasons": {
-    "duplicate": 23
+    "duplicate": 20
    }
   },
   "Grčka Info (hotel price list)": {
