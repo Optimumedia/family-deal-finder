@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-09T18:36",
- "started": "2026-12-09T17:30:15",
- "duration_s": 3954.2,
+ "generated": "2026-12-10T14:08",
+ "started": "2026-12-10T13:00:02",
+ "duration_s": 4083.4,
  "status": "fail",
  "failed_sources": [
   "Micazu (owner)"
@@ -17,12 +17,12 @@
    "status": "ok",
    "pages_fetched": 18,
    "not_modified": 0,
-   "offers_parsed": 71,
+   "offers_parsed": 72,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 147.4,
-   "avg_offers_7": 70.9,
+   "duration_s": 146.0,
+   "avg_offers_7": 71.0,
    "messages": []
   },
   {
@@ -30,15 +30,14 @@
    "status": "ok",
    "pages_fetched": 41,
    "not_modified": 0,
-   "offers_parsed": 131,
+   "offers_parsed": 129,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 335.7,
-   "avg_offers_7": 130.1,
+   "duration_s": 436.6,
+   "avg_offers_7": 130.3,
    "messages": [
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    "request failed (1): HTTPSConnectionPool(host='www.olympic.rs', port=443): Max retries exceeded with url: /services/list/?_page=3&perPage=12&language=sr&template=featured&destination=22%3A294%3A477%3A9466 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violatio"
    ]
   },
   {
@@ -46,11 +45,11 @@
    "status": "ok",
    "pages_fetched": 4,
    "not_modified": 0,
-   "offers_parsed": 27,
+   "offers_parsed": 28,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 39.3,
+   "duration_s": 43.7,
    "avg_offers_7": 25.9,
    "messages": []
   },
@@ -63,20 +62,20 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 400.4,
+   "duration_s": 390.3,
    "avg_offers_7": 24.0,
    "messages": []
   },
   {
    "name": "Savana Travel",
    "status": "ok",
-   "pages_fetched": 4,
+   "pages_fetched": 3,
    "not_modified": 0,
-   "offers_parsed": 57,
+   "offers_parsed": 53,
    "offers_rejected": 2,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 71.5,
+   "duration_s": 57.9,
    "avg_offers_7": 57.0,
    "messages": []
   },
@@ -89,8 +88,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 74.7,
-   "avg_offers_7": 158.7,
+   "duration_s": 84.0,
+   "avg_offers_7": 158.1,
    "messages": []
   },
   {
@@ -102,7 +101,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 103.5,
+   "duration_s": 95.5,
    "avg_offers_7": 75.0,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
@@ -114,25 +113,25 @@
    "status": "ok",
    "pages_fetched": 52,
    "not_modified": 0,
-   "offers_parsed": 33,
+   "offers_parsed": 34,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 428.8,
-   "avg_offers_7": 33.4,
+   "duration_s": 417.6,
+   "avg_offers_7": 33.3,
    "messages": []
   },
   {
    "name": "Grčka Info",
    "status": "ok",
-   "pages_fetched": 99,
+   "pages_fetched": 100,
    "not_modified": 0,
-   "offers_parsed": 141,
-   "offers_rejected": 15,
+   "offers_parsed": 157,
+   "offers_rejected": 19,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 776.4,
-   "avg_offers_7": 146.0,
+   "duration_s": 792.1,
+   "avg_offers_7": 142.7,
    "messages": []
   },
   {
@@ -144,7 +143,7 @@
    "offers_rejected": 5,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 288.7,
+   "duration_s": 279.8,
    "avg_offers_7": 72.0,
    "messages": []
   },
@@ -157,7 +156,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 127.5,
+   "duration_s": 135.5,
    "avg_offers_7": 0.0,
    "messages": []
   },
@@ -170,7 +169,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 441.2,
+   "duration_s": 460.7,
    "avg_offers_7": 18.7,
    "messages": []
   },
@@ -183,8 +182,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 124.0,
-   "avg_offers_7": 6.7,
+   "duration_s": 130.5,
+   "avg_offers_7": 6.4,
    "messages": []
   },
   {
@@ -211,7 +210,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 134.7,
+   "duration_s": 124.9,
    "avg_offers_7": 16.0,
    "messages": []
   },
@@ -224,11 +223,9 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 100.1,
+   "duration_s": 90.1,
    "avg_offers_7": 7.0,
-   "messages": [
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-   ]
+   "messages": []
   },
   {
    "name": "Oliver's Travels",
@@ -239,7 +236,7 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 9.6,
+   "duration_s": 10.6,
    "avg_offers_7": 9.0,
    "messages": []
   },
@@ -252,7 +249,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 23.5,
+   "duration_s": 24.2,
    "avg_offers_7": 18.0,
    "messages": []
   },
@@ -265,7 +262,7 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 8.1,
+   "duration_s": 9.5,
    "avg_offers_7": 0.0,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
@@ -276,12 +273,12 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 923,
+   "offers_parsed": 936,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 97.6,
-   "avg_offers_7": 894.3,
+   "duration_s": 85.8,
+   "avg_offers_7": 898.7,
    "messages": []
   },
   {
@@ -289,11 +286,11 @@
    "status": "partial",
    "pages_fetched": 19,
    "not_modified": 4,
-   "offers_parsed": 18,
+   "offers_parsed": 16,
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 183.0,
+   "duration_s": 183.6,
    "avg_offers_7": 18.0,
    "messages": [
     "hotel site https://www.acrotel.gr/promotions-offers/ blocked us, skipping (not getting around it): 403 bot challenge at https://www.acrotel.gr/promotions-offers/"
@@ -308,9 +305,9 @@
    }
   },
   "Grčka Info": {
-   "rejected": 15,
+   "rejected": 19,
    "reasons": {
-    "duplicate": 15
+    "duplicate": 19
    }
   },
   "Grčka Info (hotel price list)": {
