@@ -1,12 +1,13 @@
 {
- "generated": "2026-12-10T14:08",
- "started": "2026-12-10T13:00:02",
- "duration_s": 4083.4,
+ "generated": "2026-12-10T18:37",
+ "started": "2026-12-10T17:30:03",
+ "duration_s": 4042.9,
  "status": "fail",
  "failed_sources": [
   "Micazu (owner)"
  ],
  "problems": [
+  "AtlantiS (MK): 1 page(s) failed",
   "ArgusTours: 2 page(s) failed",
   "Micazu (owner) refused us today (bot wall or robots.txt), 0 offers (Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/)",
   "Hotel website: blocked part-way"
@@ -21,8 +22,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 146.0,
-   "avg_offers_7": 71.0,
+   "duration_s": 149.4,
+   "avg_offers_7": 71.1,
    "messages": []
   },
   {
@@ -34,24 +35,27 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 436.6,
-   "avg_offers_7": 130.3,
-   "messages": [
-    "request failed (1): HTTPSConnectionPool(host='www.olympic.rs', port=443): Max retries exceeded with url: /services/list/?_page=3&perPage=12&language=sr&template=featured&destination=22%3A294%3A477%3A9466 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violatio"
-   ]
+   "duration_s": 331.7,
+   "avg_offers_7": 130.1,
+   "messages": []
   },
   {
    "name": "AtlantiS (MK)",
-   "status": "ok",
-   "pages_fetched": 4,
+   "status": "partial",
+   "pages_fetched": 3,
    "not_modified": 0,
-   "offers_parsed": 28,
+   "offers_parsed": 20,
    "offers_rejected": 0,
    "blocked": 0,
-   "errors": 0,
-   "duration_s": 43.7,
-   "avg_offers_7": 25.9,
-   "messages": []
+   "errors": 1,
+   "duration_s": 166.7,
+   "avg_offers_7": 27.1,
+   "messages": [
+    "request failed (1): HTTPSConnectionPool(host='www.atlantis.mk', port=443): Read timed out. (read timeout=30)",
+    "request failed (2): HTTPSConnectionPool(host='www.atlantis.mk', port=443): Read timed out. (read timeout=30)",
+    "request failed (3): HTTPSConnectionPool(host='www.atlantis.mk', port=443): Read timed out. (read timeout=30)",
+    "AtlantiS Bansko, Bulgaria skipped: gave up after retries: https://www.atlantis.mk/hotels/bansko?PartialGuid=1f54d4c1-4682-415e-a6b3-854b99efbc22"
+   ]
   },
   {
    "name": "BulgariaSki",
@@ -62,7 +66,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 390.3,
+   "duration_s": 384.6,
    "avg_offers_7": 24.0,
    "messages": []
   },
@@ -71,12 +75,12 @@
    "status": "ok",
    "pages_fetched": 3,
    "not_modified": 0,
-   "offers_parsed": 53,
+   "offers_parsed": 56,
    "offers_rejected": 2,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 57.9,
-   "avg_offers_7": 57.0,
+   "duration_s": 56.0,
+   "avg_offers_7": 56.4,
    "messages": []
   },
   {
@@ -88,8 +92,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 84.0,
-   "avg_offers_7": 158.1,
+   "duration_s": 80.8,
+   "avg_offers_7": 157.6,
    "messages": []
   },
   {
@@ -101,7 +105,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 95.5,
+   "duration_s": 102.3,
    "avg_offers_7": 75.0,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
@@ -117,7 +121,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 417.6,
+   "duration_s": 427.8,
    "avg_offers_7": 33.3,
    "messages": []
   },
@@ -130,8 +134,8 @@
    "offers_rejected": 19,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 792.1,
-   "avg_offers_7": 142.7,
+   "duration_s": 796.4,
+   "avg_offers_7": 144.1,
    "messages": []
   },
   {
@@ -143,7 +147,7 @@
    "offers_rejected": 5,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 279.8,
+   "duration_s": 284.2,
    "avg_offers_7": 72.0,
    "messages": []
   },
@@ -156,7 +160,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 135.5,
+   "duration_s": 127.4,
    "avg_offers_7": 0.0,
    "messages": []
   },
@@ -169,7 +173,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 460.7,
+   "duration_s": 439.6,
    "avg_offers_7": 18.7,
    "messages": []
   },
@@ -182,8 +186,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 130.5,
-   "avg_offers_7": 6.4,
+   "duration_s": 122.3,
+   "avg_offers_7": 6.1,
    "messages": []
   },
   {
@@ -204,13 +208,13 @@
   {
    "name": "Plan A Travel (Montenegro)",
    "status": "ok",
-   "pages_fetched": 16,
+   "pages_fetched": 17,
    "not_modified": 0,
-   "offers_parsed": 16,
+   "offers_parsed": 18,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 124.9,
+   "duration_s": 133.0,
    "avg_offers_7": 16.0,
    "messages": []
   },
@@ -223,7 +227,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 90.1,
+   "duration_s": 90.2,
    "avg_offers_7": 7.0,
    "messages": []
   },
@@ -236,7 +240,7 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 10.6,
+   "duration_s": 11.4,
    "avg_offers_7": 9.0,
    "messages": []
   },
@@ -249,7 +253,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 24.2,
+   "duration_s": 23.3,
    "avg_offers_7": 18.0,
    "messages": []
   },
@@ -262,7 +266,7 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 9.5,
+   "duration_s": 8.4,
    "avg_offers_7": 0.0,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
@@ -273,25 +277,25 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 936,
+   "offers_parsed": 999,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 85.8,
-   "avg_offers_7": 898.7,
+   "duration_s": 108.5,
+   "avg_offers_7": 908.4,
    "messages": []
   },
   {
    "name": "Hotel website",
    "status": "partial",
    "pages_fetched": 19,
-   "not_modified": 4,
+   "not_modified": 3,
    "offers_parsed": 16,
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 183.6,
-   "avg_offers_7": 18.0,
+   "duration_s": 186.6,
+   "avg_offers_7": 17.7,
    "messages": [
     "hotel site https://www.acrotel.gr/promotions-offers/ blocked us, skipping (not getting around it): 403 bot challenge at https://www.acrotel.gr/promotions-offers/"
    ]
