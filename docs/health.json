@@ -1,15 +1,13 @@
 {
- "generated": "2026-12-11T14:27",
- "started": "2026-12-11T13:00:03",
- "duration_s": 5245.1,
+ "generated": "2026-12-11T18:36",
+ "started": "2026-12-11T17:30:25",
+ "duration_s": 3966.0,
  "status": "fail",
  "failed_sources": [
   "Micazu (owner)"
  ],
  "problems": [
-  "BulgariaSki: 1 page(s) failed",
   "ArgusTours: 2 page(s) failed",
-  "Pochivka.bg (owner): 7 page(s) failed",
   "Micazu (owner) refused us today (bot wall or robots.txt), 0 offers (Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/)",
   "Hotel website: blocked part-way"
  ],
@@ -23,8 +21,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 141.0,
-   "avg_offers_7": 71.3,
+   "duration_s": 146.2,
+   "avg_offers_7": 71.4,
    "messages": []
   },
   {
@@ -36,11 +34,9 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 340.6,
-   "avg_offers_7": 130.0,
-   "messages": [
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-   ]
+   "duration_s": 325.6,
+   "avg_offers_7": 129.7,
+   "messages": []
   },
   {
    "name": "AtlantiS (MK)",
@@ -51,27 +47,22 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 57.7,
-   "avg_offers_7": 26.1,
+   "duration_s": 38.1,
+   "avg_offers_7": 26.3,
    "messages": []
   },
   {
    "name": "BulgariaSki",
-   "status": "partial",
-   "pages_fetched": 18,
+   "status": "ok",
+   "pages_fetched": 49,
    "not_modified": 0,
-   "offers_parsed": 8,
+   "offers_parsed": 24,
    "offers_rejected": 0,
    "blocked": 0,
-   "errors": 1,
-   "duration_s": 353.3,
-   "avg_offers_7": 24.0,
-   "messages": [
-    "request failed (1): HTTPSConnectionPool(host='www.bulgariaski.com', port=443): Read timed out. (read timeout=30)",
-    "request failed (2): HTTPSConnectionPool(host='www.bulgariaski.com', port=443): Read timed out. (read timeout=30)",
-    "BulgariaSki Bansko, Bulgaria skipped: gave up after retries: https://www.bulgariaski.com/bansko/hotels/",
-    "request failed (1): HTTPSConnectionPool(host='www.bulgariaski.com', port=443): Read timed out. (read timeout=30)"
-   ]
+   "errors": 0,
+   "duration_s": 391.8,
+   "avg_offers_7": 21.7,
+   "messages": []
   },
   {
    "name": "Savana Travel",
@@ -82,8 +73,8 @@
    "offers_rejected": 2,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 59.1,
-   "avg_offers_7": 56.3,
+   "duration_s": 57.8,
+   "avg_offers_7": 55.9,
    "messages": []
   },
   {
@@ -95,8 +86,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 81.6,
-   "avg_offers_7": 157.0,
+   "duration_s": 82.6,
+   "avg_offers_7": 156.7,
    "messages": []
   },
   {
@@ -108,7 +99,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 102.3,
+   "duration_s": 98.9,
    "avg_offers_7": 75.0,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
@@ -117,22 +108,16 @@
   },
   {
    "name": "Pochivka.bg (owner)",
-   "status": "partial",
-   "pages_fetched": 43,
+   "status": "ok",
+   "pages_fetched": 52,
    "not_modified": 0,
-   "offers_parsed": 29,
+   "offers_parsed": 34,
    "offers_rejected": 0,
    "blocked": 0,
-   "errors": 7,
-   "duration_s": 1696.4,
-   "avg_offers_7": 33.3,
-   "messages": [
-    "request failed (1): HTTPSConnectionPool(host='pochivka.bg', port=443): Read timed out. (read timeout=30)",
-    "request failed (1): HTTPSConnectionPool(host='pochivka.bg', port=443): Read timed out. (read timeout=30)",
-    "request failed (2): HTTPSConnectionPool(host='pochivka.bg', port=443): Read timed out. (read timeout=30)",
-    "request failed (3): HTTPSConnectionPool(host='pochivka.bg', port=443): Read timed out. (read timeout=30)",
-    "Pochivka.bg https://pochivka.bg/apartament-detelina-rezidens-o61113 skipped: gave up after retries: https://pochivka.bg/apartament-detelina-rezidens-o61113"
-   ]
+   "errors": 0,
+   "duration_s": 410.3,
+   "avg_offers_7": 32.7,
+   "messages": []
   },
   {
    "name": "Grčka Info",
@@ -143,8 +128,8 @@
    "offers_rejected": 19,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 803.1,
-   "avg_offers_7": 145.6,
+   "duration_s": 809.7,
+   "avg_offers_7": 146.9,
    "messages": []
   },
   {
@@ -156,7 +141,7 @@
    "offers_rejected": 5,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 293.4,
+   "duration_s": 286.2,
    "avg_offers_7": 72.0,
    "messages": []
   },
@@ -169,7 +154,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 138.0,
+   "duration_s": 121.4,
    "avg_offers_7": 0.0,
    "messages": []
   },
@@ -178,11 +163,11 @@
    "status": "ok",
    "pages_fetched": 57,
    "not_modified": 0,
-   "offers_parsed": 18,
+   "offers_parsed": 19,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 486.5,
+   "duration_s": 447.2,
    "avg_offers_7": 18.7,
    "messages": []
   },
@@ -195,7 +180,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 138.3,
+   "duration_s": 129.5,
    "avg_offers_7": 7.1,
    "messages": []
   },
@@ -223,8 +208,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 140.3,
-   "avg_offers_7": 16.3,
+   "duration_s": 147.0,
+   "avg_offers_7": 16.6,
    "messages": []
   },
   {
@@ -236,7 +221,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 88.6,
+   "duration_s": 88.3,
    "avg_offers_7": 7.0,
    "messages": []
   },
@@ -249,7 +234,7 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 12.0,
+   "duration_s": 9.2,
    "avg_offers_7": 9.0,
    "messages": []
   },
@@ -262,7 +247,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 23.8,
+   "duration_s": 29.0,
    "avg_offers_7": 18.0,
    "messages": []
   },
@@ -275,7 +260,7 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 10.2,
+   "duration_s": 9.4,
    "avg_offers_7": 0.0,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
@@ -286,27 +271,28 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 975,
+   "offers_parsed": 1003,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 86.7,
-   "avg_offers_7": 927.3,
+   "duration_s": 103.3,
+   "avg_offers_7": 942.6,
    "messages": []
   },
   {
    "name": "Hotel website",
    "status": "partial",
    "pages_fetched": 19,
-   "not_modified": 3,
+   "not_modified": 4,
    "offers_parsed": 16,
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 184.7,
-   "avg_offers_7": 17.4,
+   "duration_s": 201.2,
+   "avg_offers_7": 17.1,
    "messages": [
-    "hotel site https://www.acrotel.gr/promotions-offers/ blocked us, skipping (not getting around it): 403 bot challenge at https://www.acrotel.gr/promotions-offers/"
+    "hotel site https://www.acrotel.gr/promotions-offers/ blocked us, skipping (not getting around it): 403 bot challenge at https://www.acrotel.gr/promotions-offers/",
+    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
    ]
   }
  ],
