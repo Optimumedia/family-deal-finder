@@ -1,17 +1,16 @@
 {
- "generated": "2026-12-14T10:32",
- "started": "2026-12-12T13:27:09",
- "duration_s": 162340.4,
+ "generated": "2026-12-14T13:54",
+ "started": "2026-12-14T12:37:27",
+ "duration_s": 4612.9,
  "status": "fail",
  "failed_sources": [
+  "Grčka Info",
   "Micazu (owner)"
  ],
  "problems": [
   "ArgusTours: 2 page(s) failed",
-  "Grčka Info: 8 page(s) failed, 7 of 48 offers rejected by validation",
-  "Kajak.mk: 1 page(s) failed",
-  "Micazu (owner) refused us today (bot wall or robots.txt), 0 offers (Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/)",
-  "Hotel website: blocked part-way"
+  "Grčka Info returned 0 offers today (usually ~135); the page layout may have changed",
+  "Micazu (owner) refused us today (bot wall or robots.txt), 0 offers (Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/)"
  ],
  "sources": [
   {
@@ -23,8 +22,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 143.8,
-   "avg_offers_7": 71.6,
+   "duration_s": 144.8,
+   "avg_offers_7": 72.0,
    "messages": []
   },
   {
@@ -36,8 +35,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 327.2,
-   "avg_offers_7": 129.6,
+   "duration_s": 342.8,
+   "avg_offers_7": 129.4,
    "messages": []
   },
   {
@@ -49,8 +48,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 39.8,
-   "avg_offers_7": 26.4,
+   "duration_s": 37.9,
+   "avg_offers_7": 26.6,
    "messages": []
   },
   {
@@ -71,12 +70,12 @@
    "status": "ok",
    "pages_fetched": 3,
    "not_modified": 0,
-   "offers_parsed": 54,
-   "offers_rejected": 2,
+   "offers_parsed": 38,
+   "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 55.2,
-   "avg_offers_7": 55.4,
+   "duration_s": 58.9,
+   "avg_offers_7": 55.0,
    "messages": []
   },
   {
@@ -88,8 +87,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 80.8,
-   "avg_offers_7": 156.4,
+   "duration_s": 82.1,
+   "avg_offers_7": 156.1,
    "messages": []
   },
   {
@@ -101,7 +100,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 98.8,
+   "duration_s": 99.5,
    "avg_offers_7": 75.0,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
@@ -117,24 +116,24 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 413.0,
-   "avg_offers_7": 32.9,
+   "duration_s": 419.8,
+   "avg_offers_7": 33.0,
    "messages": []
   },
   {
    "name": "Grčka Info",
-   "status": "partial",
-   "pages_fetched": 24,
+   "status": "zero",
+   "pages_fetched": 0,
    "not_modified": 0,
-   "offers_parsed": 48,
-   "offers_rejected": 7,
+   "offers_parsed": 0,
+   "offers_rejected": 0,
    "blocked": 0,
    "errors": 8,
-   "duration_s": 1687.3,
-   "avg_offers_7": 148.1,
+   "duration_s": 1465.5,
+   "avg_offers_7": 134.9,
    "messages": [
-    "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-sitonija/210/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-sitonija/210/3/?udaljenost%5B0%5D=1",
-    "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/2/?udaljenost%5B0%5D=1",
+    "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-sitonija/210/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-sitonija/210/?udaljenost%5B0%5D=1",
+    "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/?udaljenost%5B0%5D=1",
     "Grčka Info list https://grckainfo.com/sr/smestaji/paralia/333/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/paralia/333/?udaljenost%5B0%5D=1",
     "Grčka Info list https://grckainfo.com/sr/smestaji/leptokarija/335/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/leptokarija/335/?udaljenost%5B0%5D=1",
     "Grčka Info list https://grckainfo.com/sr/smestaji/nei-pori/337/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/nei-pori/337/?udaljenost%5B0%5D=1"
@@ -149,27 +148,22 @@
    "offers_rejected": 5,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 289.9,
+   "duration_s": 295.0,
    "avg_offers_7": 72.0,
    "messages": []
   },
   {
    "name": "Kajak.mk",
-   "status": "partial",
-   "pages_fetched": 14,
+   "status": "ok",
+   "pages_fetched": 16,
    "not_modified": 0,
    "offers_parsed": 0,
    "offers_rejected": 0,
    "blocked": 0,
-   "errors": 1,
-   "duration_s": 157548.3,
+   "errors": 0,
+   "duration_s": 129.3,
    "avg_offers_7": 0.0,
-   "messages": [
-    "request failed (1): HTTPSConnectionPool(host='kajak.mk', port=443): Max retries exceeded with url: /smestuvanja/a16107ff-bitolski-region?Page=3 (Caused by NameResolutionError(\"HTTPSConnection(host='kajak.mk', port=443): Failed to resolve 'kajak.mk' ([Errno 11001] getaddrinfo failed)\"))",
-    "request failed (2): HTTPSConnectionPool(host='kajak.mk', port=443): Max retries exceeded with url: /smestuvanja/a16107ff-bitolski-region?Page=3 (Caused by NameResolutionError(\"HTTPSConnection(host='kajak.mk', port=443): Failed to resolve 'kajak.mk' ([Errno 11001] getaddrinfo failed)\"))",
-    "request failed (3): HTTPSConnectionPool(host='kajak.mk', port=443): Max retries exceeded with url: /smestuvanja/a16107ff-bitolski-region?Page=3 (Caused by NameResolutionError(\"HTTPSConnection(host='kajak.mk', port=443): Failed to resolve 'kajak.mk' ([Errno 11001] getaddrinfo failed)\"))",
-    "Kajak Pelister, North Macedonia skipped: gave up after retries: https://kajak.mk/smestuvanja/a16107ff-bitolski-region?Page=3"
-   ]
+   "messages": []
   },
   {
    "name": "Relaxo (hotel only)",
@@ -180,8 +174,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 446.6,
-   "avg_offers_7": 18.7,
+   "duration_s": 444.3,
+   "avg_offers_7": 18.9,
    "messages": []
   },
   {
@@ -193,8 +187,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 132.1,
-   "avg_offers_7": 7.3,
+   "duration_s": 125.7,
+   "avg_offers_7": 7.6,
    "messages": []
   },
   {
@@ -221,11 +215,9 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 144.4,
-   "avg_offers_7": 16.9,
-   "messages": [
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-   ]
+   "duration_s": 138.7,
+   "avg_offers_7": 17.1,
+   "messages": []
   },
   {
    "name": "Bee Travel (hotel only)",
@@ -236,9 +228,11 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 92.2,
+   "duration_s": 96.8,
    "avg_offers_7": 7.0,
-   "messages": []
+   "messages": [
+    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   ]
   },
   {
    "name": "Oliver's Travels",
@@ -249,7 +243,7 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 8.4,
+   "duration_s": 10.2,
    "avg_offers_7": 9.0,
    "messages": []
   },
@@ -262,7 +256,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 25.7,
+   "duration_s": 23.5,
    "avg_offers_7": 18.0,
    "messages": []
   },
@@ -275,7 +269,7 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 7.8,
+   "duration_s": 10.6,
    "avg_offers_7": 0.0,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
@@ -286,44 +280,29 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 904,
+   "offers_parsed": 840,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 93.4,
-   "avg_offers_7": 954.1,
+   "duration_s": 100.8,
+   "avg_offers_7": 951.7,
    "messages": []
   },
   {
    "name": "Hotel website",
-   "status": "partial",
-   "pages_fetched": 19,
-   "not_modified": 2,
+   "status": "ok",
+   "pages_fetched": 20,
+   "not_modified": 4,
    "offers_parsed": 15,
    "offers_rejected": 0,
-   "blocked": 1,
+   "blocked": 0,
    "errors": 0,
-   "duration_s": 199.8,
-   "avg_offers_7": 16.9,
-   "messages": [
-    "hotel site https://www.acrotel.gr/promotions-offers/ blocked us, skipping (not getting around it): 403 bot challenge at https://www.acrotel.gr/promotions-offers/",
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-   ]
+   "duration_s": 189.4,
+   "avg_offers_7": 16.4,
+   "messages": []
   }
  ],
  "rejected_by_source": {
-  "Savana Travel": {
-   "rejected": 2,
-   "reasons": {
-    "duplicate": 2
-   }
-  },
-  "Grčka Info": {
-   "rejected": 7,
-   "reasons": {
-    "duplicate": 7
-   }
-  },
   "Grčka Info (hotel price list)": {
    "rejected": 5,
    "reasons": {
