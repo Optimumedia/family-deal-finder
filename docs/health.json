@@ -1,15 +1,14 @@
 {
- "generated": "2026-12-14T13:54",
- "started": "2026-12-14T12:37:27",
- "duration_s": 4612.9,
+ "generated": "2026-12-14T18:40",
+ "started": "2026-12-14T17:30:02",
+ "duration_s": 4256.5,
  "status": "fail",
  "failed_sources": [
-  "Grčka Info",
   "Micazu (owner)"
  ],
  "problems": [
   "ArgusTours: 2 page(s) failed",
-  "Grčka Info returned 0 offers today (usually ~135); the page layout may have changed",
+  "Grčka Info: 2 page(s) failed, 15 of 132 offers rejected by validation",
   "Micazu (owner) refused us today (bot wall or robots.txt), 0 offers (Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/)"
  ],
  "sources": [
@@ -22,21 +21,21 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 144.8,
-   "avg_offers_7": 72.0,
+   "duration_s": 142.6,
+   "avg_offers_7": 72.4,
    "messages": []
   },
   {
    "name": "Olympic",
    "status": "ok",
-   "pages_fetched": 41,
+   "pages_fetched": 42,
    "not_modified": 0,
-   "offers_parsed": 129,
+   "offers_parsed": 128,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 342.8,
-   "avg_offers_7": 129.4,
+   "duration_s": 343.0,
+   "avg_offers_7": 129.3,
    "messages": []
   },
   {
@@ -48,8 +47,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 37.9,
-   "avg_offers_7": 26.6,
+   "duration_s": 35.8,
+   "avg_offers_7": 26.7,
    "messages": []
   },
   {
@@ -61,7 +60,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 392.0,
+   "duration_s": 390.4,
    "avg_offers_7": 21.7,
    "messages": []
   },
@@ -74,8 +73,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 58.9,
-   "avg_offers_7": 55.0,
+   "duration_s": 55.9,
+   "avg_offers_7": 52.3,
    "messages": []
   },
   {
@@ -87,8 +86,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 82.1,
-   "avg_offers_7": 156.1,
+   "duration_s": 86.7,
+   "avg_offers_7": 155.9,
    "messages": []
   },
   {
@@ -100,7 +99,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 99.5,
+   "duration_s": 99.6,
    "avg_offers_7": 75.0,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
@@ -116,27 +115,24 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 419.8,
-   "avg_offers_7": 33.0,
+   "duration_s": 415.1,
+   "avg_offers_7": 33.1,
    "messages": []
   },
   {
    "name": "Grčka Info",
-   "status": "zero",
-   "pages_fetched": 0,
+   "status": "partial",
+   "pages_fetched": 74,
    "not_modified": 0,
-   "offers_parsed": 0,
-   "offers_rejected": 0,
+   "offers_parsed": 132,
+   "offers_rejected": 15,
    "blocked": 0,
-   "errors": 8,
-   "duration_s": 1465.5,
-   "avg_offers_7": 134.9,
+   "errors": 2,
+   "duration_s": 1109.3,
+   "avg_offers_7": 114.7,
    "messages": [
     "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-sitonija/210/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-sitonija/210/?udaljenost%5B0%5D=1",
-    "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/?udaljenost%5B0%5D=1",
-    "Grčka Info list https://grckainfo.com/sr/smestaji/paralia/333/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/paralia/333/?udaljenost%5B0%5D=1",
-    "Grčka Info list https://grckainfo.com/sr/smestaji/leptokarija/335/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/leptokarija/335/?udaljenost%5B0%5D=1",
-    "Grčka Info list https://grckainfo.com/sr/smestaji/nei-pori/337/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/nei-pori/337/?udaljenost%5B0%5D=1"
+    "Grčka Info list https://grckainfo.com/sr/smestaji/paralia/333/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/paralia/333/?udaljenost%5B0%5D=1"
    ]
   },
   {
@@ -148,7 +144,7 @@
    "offers_rejected": 5,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 295.0,
+   "duration_s": 277.9,
    "avg_offers_7": 72.0,
    "messages": []
   },
@@ -161,7 +157,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 129.3,
+   "duration_s": 126.2,
    "avg_offers_7": 0.0,
    "messages": []
   },
@@ -174,7 +170,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 444.3,
+   "duration_s": 453.6,
    "avg_offers_7": 18.9,
    "messages": []
   },
@@ -187,8 +183,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 125.7,
-   "avg_offers_7": 7.6,
+   "duration_s": 137.7,
+   "avg_offers_7": 7.9,
    "messages": []
   },
   {
@@ -200,7 +196,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 0.0,
+   "duration_s": 0.2,
    "avg_offers_7": 0.0,
    "messages": [
     "Radio Radio: pypdf is not installed (pip install pypdf) — source skipped"
@@ -215,8 +211,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 138.7,
-   "avg_offers_7": 17.1,
+   "duration_s": 138.0,
+   "avg_offers_7": 17.4,
    "messages": []
   },
   {
@@ -228,11 +224,9 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 96.8,
+   "duration_s": 94.1,
    "avg_offers_7": 7.0,
-   "messages": [
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-   ]
+   "messages": []
   },
   {
    "name": "Oliver's Travels",
@@ -243,7 +237,7 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 10.2,
+   "duration_s": 10.6,
    "avg_offers_7": 9.0,
    "messages": []
   },
@@ -256,7 +250,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 23.5,
+   "duration_s": 25.2,
    "avg_offers_7": 18.0,
    "messages": []
   },
@@ -269,7 +263,7 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 10.6,
+   "duration_s": 11.0,
    "avg_offers_7": 0.0,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
@@ -280,29 +274,35 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 840,
+   "offers_parsed": 971,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 100.8,
-   "avg_offers_7": 951.7,
+   "duration_s": 97.4,
+   "avg_offers_7": 940.0,
    "messages": []
   },
   {
    "name": "Hotel website",
    "status": "ok",
    "pages_fetched": 20,
-   "not_modified": 4,
+   "not_modified": 3,
    "offers_parsed": 15,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 189.4,
-   "avg_offers_7": 16.4,
+   "duration_s": 190.5,
+   "avg_offers_7": 16.0,
    "messages": []
   }
  ],
  "rejected_by_source": {
+  "Grčka Info": {
+   "rejected": 15,
+   "reasons": {
+    "duplicate": 15
+   }
+  },
   "Grčka Info (hotel price list)": {
    "rejected": 5,
    "reasons": {
