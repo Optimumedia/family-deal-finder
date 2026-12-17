@@ -1,16 +1,14 @@
 {
- "generated": "2026-12-16T18:59",
- "started": "2026-12-16T17:30:02",
- "duration_s": 5353.4,
+ "generated": "2026-12-17T14:19",
+ "started": "2026-12-17T13:00:03",
+ "duration_s": 4794.2,
  "status": "fail",
  "failed_sources": [
-  "AtlantiS (MK)",
   "Micazu (owner)"
  ],
  "problems": [
-  "AtlantiS (MK) returned 0 offers today (usually ~28); the page layout may have changed",
   "ArgusTours: 2 page(s) failed",
-  "Grčka Info: 7 page(s) failed, 5 of 34 offers rejected by validation",
+  "Grčka Info: 7 page(s) failed, 11 of 52 offers rejected by validation",
   "Micazu (owner) refused us today (bot wall or robots.txt), 0 offers (Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/)"
  ],
  "sources": [
@@ -23,8 +21,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 145.8,
-   "avg_offers_7": 73.7,
+   "duration_s": 144.3,
+   "avg_offers_7": 74.0,
    "messages": []
   },
   {
@@ -36,28 +34,22 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 321.1,
-   "avg_offers_7": 129.4,
+   "duration_s": 326.3,
+   "avg_offers_7": 129.7,
    "messages": []
   },
   {
    "name": "AtlantiS (MK)",
-   "status": "zero",
-   "pages_fetched": 0,
+   "status": "ok",
+   "pages_fetched": 4,
    "not_modified": 0,
-   "offers_parsed": 0,
+   "offers_parsed": 28,
    "offers_rejected": 0,
    "blocked": 0,
-   "errors": 4,
-   "duration_s": 501.2,
-   "avg_offers_7": 28.0,
-   "messages": [
-    "request failed (1): HTTPSConnectionPool(host='www.atlantis.mk', port=443): Read timed out. (read timeout=30)",
-    "request failed (2): HTTPSConnectionPool(host='www.atlantis.mk', port=443): Read timed out. (read timeout=30)",
-    "request failed (3): HTTPSConnectionPool(host='www.atlantis.mk', port=443): Read timed out. (read timeout=30)",
-    "AtlantiS Bansko, Bulgaria skipped: gave up after retries: https://www.atlantis.mk/hotels/bansko?PartialGuid=1f54d4c1-4682-415e-a6b3-854b99efbc22",
-    "request failed (1): HTTPSConnectionPool(host='atlantisonline.mk', port=443): Read timed out. (read timeout=30)"
-   ]
+   "errors": 0,
+   "duration_s": 41.5,
+   "avg_offers_7": 24.0,
+   "messages": []
   },
   {
    "name": "BulgariaSki",
@@ -68,7 +60,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 404.4,
+   "duration_s": 386.9,
    "avg_offers_7": 24.0,
    "messages": []
   },
@@ -77,12 +69,12 @@
    "status": "ok",
    "pages_fetched": 4,
    "not_modified": 0,
-   "offers_parsed": 43,
+   "offers_parsed": 42,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 73.7,
-   "avg_offers_7": 44.1,
+   "duration_s": 72.5,
+   "avg_offers_7": 42.6,
    "messages": []
   },
   {
@@ -94,23 +86,21 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 122.1,
+   "duration_s": 77.5,
    "avg_offers_7": 155.0,
-   "messages": [
-    "request failed (1): HTTPSConnectionPool(host='www.supernovatravel.rs', port=443): Read timed out. (read timeout=30)"
-   ]
+   "messages": []
   },
   {
    "name": "ArgusTours",
    "status": "partial",
    "pages_fetched": 3,
    "not_modified": 0,
-   "offers_parsed": 85,
+   "offers_parsed": 84,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 102.9,
-   "avg_offers_7": 74.7,
+   "duration_s": 96.1,
+   "avg_offers_7": 76.1,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
     "ArgusTours Thassos skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/tasos-hoteli-sopstveni-prevoz-2027"
@@ -125,27 +115,27 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 399.6,
+   "duration_s": 412.6,
    "avg_offers_7": 34.0,
    "messages": []
   },
   {
    "name": "Grčka Info",
    "status": "partial",
-   "pages_fetched": 19,
+   "pages_fetched": 29,
    "not_modified": 0,
-   "offers_parsed": 34,
-   "offers_rejected": 5,
+   "offers_parsed": 52,
+   "offers_rejected": 11,
    "blocked": 0,
    "errors": 7,
-   "duration_s": 1632.9,
-   "avg_offers_7": 71.1,
+   "duration_s": 1660.7,
+   "avg_offers_7": 54.6,
    "messages": [
-    "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-sitonija/210/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-sitonija/210/?udaljenost%5B0%5D=1",
-    "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/2/?udaljenost%5B0%5D=1",
+    "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/?udaljenost%5B0%5D=1",
     "Grčka Info list https://grckainfo.com/sr/smestaji/paralia/333/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/paralia/333/?udaljenost%5B0%5D=1",
-    "Grčka Info list https://grckainfo.com/sr/smestaji/leptokarija/335/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/leptokarija/335/2/?udaljenost%5B0%5D=1",
-    "Grčka Info list https://grckainfo.com/sr/smestaji/nei-pori/337/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/nei-pori/337/?udaljenost%5B0%5D=1"
+    "Grčka Info list https://grckainfo.com/sr/smestaji/leptokarija/335/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/leptokarija/335/?udaljenost%5B0%5D=1",
+    "Grčka Info list https://grckainfo.com/sr/smestaji/nei-pori/337/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/nei-pori/337/?udaljenost%5B0%5D=1",
+    "Grčka Info list https://grckainfo.com/sr/smestaji/stavros/344/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/stavros/344/?udaljenost%5B0%5D=1"
    ]
   },
   {
@@ -157,7 +147,7 @@
    "offers_rejected": 5,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 281.6,
+   "duration_s": 274.7,
    "avg_offers_7": 72.0,
    "messages": []
   },
@@ -170,7 +160,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 128.5,
+   "duration_s": 132.8,
    "avg_offers_7": 0.0,
    "messages": []
   },
@@ -183,7 +173,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 456.3,
+   "duration_s": 467.4,
    "avg_offers_7": 19.0,
    "messages": []
   },
@@ -196,8 +186,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 131.1,
-   "avg_offers_7": 9.7,
+   "duration_s": 132.5,
+   "avg_offers_7": 10.1,
    "messages": []
   },
   {
@@ -209,7 +199,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 0.1,
+   "duration_s": 0.0,
    "avg_offers_7": 0.0,
    "messages": [
     "Radio Radio: pypdf is not installed (pip install pypdf) — source skipped"
@@ -218,18 +208,15 @@
   {
    "name": "Plan A Travel (Montenegro)",
    "status": "ok",
-   "pages_fetched": 19,
+   "pages_fetched": 20,
    "not_modified": 0,
-   "offers_parsed": 22,
+   "offers_parsed": 24,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 192.5,
-   "avg_offers_7": 18.9,
-   "messages": [
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-    "request failed (1): ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
-   ]
+   "duration_s": 160.6,
+   "avg_offers_7": 19.4,
+   "messages": []
   },
   {
    "name": "Bee Travel (hotel only)",
@@ -240,7 +227,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 97.4,
+   "duration_s": 83.7,
    "avg_offers_7": 7.0,
    "messages": []
   },
@@ -253,7 +240,7 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 10.8,
+   "duration_s": 11.6,
    "avg_offers_7": 9.0,
    "messages": []
   },
@@ -266,7 +253,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 24.3,
+   "duration_s": 25.8,
    "avg_offers_7": 18.0,
    "messages": []
   },
@@ -279,7 +266,7 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 8.4,
+   "duration_s": 8.0,
    "avg_offers_7": 0.0,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
@@ -290,33 +277,33 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 869,
+   "offers_parsed": 914,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 103.7,
-   "avg_offers_7": 918.7,
+   "duration_s": 88.3,
+   "avg_offers_7": 899.6,
    "messages": []
   },
   {
    "name": "Hotel website",
    "status": "ok",
    "pages_fetched": 20,
-   "not_modified": 4,
+   "not_modified": 3,
    "offers_parsed": 15,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 189.6,
-   "avg_offers_7": 15.1,
+   "duration_s": 172.9,
+   "avg_offers_7": 15.0,
    "messages": []
   }
  ],
  "rejected_by_source": {
   "Grčka Info": {
-   "rejected": 5,
+   "rejected": 11,
    "reasons": {
-    "duplicate": 5
+    "duplicate": 11
    }
   },
   "Grčka Info (hotel price list)": {
