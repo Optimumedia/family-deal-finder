@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T14:43",
- "started": "2026-12-21T13:32:13",
- "duration_s": 4269.7,
+ "generated": "2026-12-21T18:40",
+ "started": "2026-12-21T17:30:02",
+ "duration_s": 4255.4,
  "status": "fail",
  "failed_sources": [
   "Micazu (owner)"
@@ -14,27 +14,30 @@
   {
    "name": "Travelland",
    "status": "ok",
-   "pages_fetched": 18,
+   "pages_fetched": 14,
    "not_modified": 0,
    "offers_parsed": 75,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 146.5,
-   "avg_offers_7": 74.1,
-   "messages": []
+   "duration_s": 138.7,
+   "avg_offers_7": 74.3,
+   "messages": [
+    "Travelland: no destination code or tag category on https://www.travelland.rs/destinacije/grcka/letovanje/hoteli/halkidiki/kasandra/",
+    "Travelland: no destination code or tag category on https://www.travelland.rs/destinacije/grcka/letovanje/hoteli/halkidiki/sitonija/"
+   ]
   },
   {
    "name": "Olympic",
    "status": "ok",
    "pages_fetched": 41,
    "not_modified": 0,
-   "offers_parsed": 131,
+   "offers_parsed": 132,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 337.2,
-   "avg_offers_7": 130.7,
+   "duration_s": 337.8,
+   "avg_offers_7": 130.9,
    "messages": []
   },
   {
@@ -42,11 +45,11 @@
    "status": "ok",
    "pages_fetched": 4,
    "not_modified": 0,
-   "offers_parsed": 28,
+   "offers_parsed": 29,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 39.1,
+   "duration_s": 50.9,
    "avg_offers_7": 24.0,
    "messages": []
   },
@@ -59,7 +62,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 385.1,
+   "duration_s": 388.2,
    "avg_offers_7": 24.0,
    "messages": []
   },
@@ -68,25 +71,25 @@
    "status": "ok",
    "pages_fetched": 4,
    "not_modified": 0,
-   "offers_parsed": 41,
+   "offers_parsed": 42,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 73.3,
-   "avg_offers_7": 42.0,
+   "duration_s": 74.5,
+   "avg_offers_7": 41.7,
    "messages": []
   },
   {
    "name": "Kopaonik apartments",
    "status": "ok",
    "pages_fetched": 10,
-   "not_modified": 0,
+   "not_modified": 4,
    "offers_parsed": 145,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 77.9,
-   "avg_offers_7": 155.0,
+   "duration_s": 84.3,
+   "avg_offers_7": 153.6,
    "messages": []
   },
   {
@@ -98,8 +101,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 99.9,
-   "avg_offers_7": 82.6,
+   "duration_s": 100.7,
+   "avg_offers_7": 84.4,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
     "ArgusTours Thassos skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/tasos-hoteli-sopstveni-prevoz-2027"
@@ -114,8 +117,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 412.0,
-   "avg_offers_7": 33.4,
+   "duration_s": 421.7,
+   "avg_offers_7": 33.6,
    "messages": []
   },
   {
@@ -127,8 +130,8 @@
    "offers_rejected": 16,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 1123.3,
-   "avg_offers_7": 34.9,
+   "duration_s": 1023.9,
+   "avg_offers_7": 53.7,
    "messages": []
   },
   {
@@ -140,7 +143,7 @@
    "offers_rejected": 5,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 284.7,
+   "duration_s": 279.4,
    "avg_offers_7": 71.9,
    "messages": []
   },
@@ -153,7 +156,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 118.4,
+   "duration_s": 130.0,
    "avg_offers_7": 0.0,
    "messages": []
   },
@@ -162,12 +165,12 @@
    "status": "ok",
    "pages_fetched": 57,
    "not_modified": 0,
-   "offers_parsed": 18,
+   "offers_parsed": 19,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 458.9,
-   "avg_offers_7": 19.0,
+   "duration_s": 461.7,
+   "avg_offers_7": 18.9,
    "messages": []
   },
   {
@@ -179,8 +182,8 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 127.8,
-   "avg_offers_7": 10.9,
+   "duration_s": 127.3,
+   "avg_offers_7": 11.0,
    "messages": []
   },
   {
@@ -201,17 +204,15 @@
   {
    "name": "Plan A Travel (Montenegro)",
    "status": "ok",
-   "pages_fetched": 20,
+   "pages_fetched": 21,
    "not_modified": 0,
-   "offers_parsed": 24,
+   "offers_parsed": 26,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 172.2,
-   "avg_offers_7": 22.6,
-   "messages": [
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-   ]
+   "duration_s": 172.9,
+   "avg_offers_7": 23.1,
+   "messages": []
   },
   {
    "name": "Bee Travel (hotel only)",
@@ -222,7 +223,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 84.6,
+   "duration_s": 92.5,
    "avg_offers_7": 7.0,
    "messages": []
   },
@@ -235,7 +236,7 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 14.2,
+   "duration_s": 11.9,
    "avg_offers_7": 9.0,
    "messages": []
   },
@@ -248,7 +249,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 25.6,
+   "duration_s": 24.8,
    "avg_offers_7": 18.0,
    "messages": []
   },
@@ -261,7 +262,7 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 6.7,
+   "duration_s": 9.6,
    "avg_offers_7": 0.0,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
@@ -272,25 +273,25 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 989,
+   "offers_parsed": 995,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 93.7,
-   "avg_offers_7": 888.7,
+   "duration_s": 106.8,
+   "avg_offers_7": 907.1,
    "messages": []
   },
   {
    "name": "Hotel website",
    "status": "ok",
    "pages_fetched": 20,
-   "not_modified": 2,
+   "not_modified": 4,
    "offers_parsed": 18,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 176.8,
-   "avg_offers_7": 15.0,
+   "duration_s": 179.7,
+   "avg_offers_7": 15.4,
    "messages": []
   }
  ],
