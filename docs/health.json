@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T14:06",
- "started": "2026-12-23T13:00:02",
- "duration_s": 4013.7,
+ "generated": "2026-12-23T18:37",
+ "started": "2026-12-23T17:30:02",
+ "duration_s": 4055.4,
  "status": "fail",
  "failed_sources": [
   "Micazu (owner)"
@@ -20,8 +20,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 130.2,
-   "avg_offers_7": 74.7,
+   "duration_s": 130.3,
+   "avg_offers_7": 74.9,
    "messages": [
     "Travelland: no destination code or tag category on https://www.travelland.rs/destinacije/grcka/letovanje/hoteli/halkidiki/kasandra/",
     "Travelland: no destination code or tag category on https://www.travelland.rs/destinacije/grcka/letovanje/hoteli/halkidiki/sitonija/"
@@ -32,11 +32,11 @@
    "status": "ok",
    "pages_fetched": 41,
    "not_modified": 0,
-   "offers_parsed": 131,
+   "offers_parsed": 132,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 334.4,
+   "duration_s": 320.5,
    "avg_offers_7": 131.3,
    "messages": []
   },
@@ -49,8 +49,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 49.8,
-   "avg_offers_7": 28.7,
+   "duration_s": 36.8,
+   "avg_offers_7": 29.0,
    "messages": []
   },
   {
@@ -62,7 +62,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 381.0,
+   "duration_s": 402.7,
    "avg_offers_7": 24.0,
    "messages": []
   },
@@ -71,12 +71,12 @@
    "status": "ok",
    "pages_fetched": 4,
    "not_modified": 0,
-   "offers_parsed": 42,
+   "offers_parsed": 44,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 73.1,
-   "avg_offers_7": 41.1,
+   "duration_s": 71.4,
+   "avg_offers_7": 41.3,
    "messages": []
   },
   {
@@ -88,8 +88,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 84.5,
-   "avg_offers_7": 149.3,
+   "duration_s": 76.8,
+   "avg_offers_7": 147.9,
    "messages": []
   },
   {
@@ -101,7 +101,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 99.4,
+   "duration_s": 98.2,
    "avg_offers_7": 87.0,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
@@ -111,14 +111,14 @@
   {
    "name": "Pochivka.bg (owner)",
    "status": "ok",
-   "pages_fetched": 51,
+   "pages_fetched": 52,
    "not_modified": 0,
    "offers_parsed": 36,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 405.1,
-   "avg_offers_7": 34.0,
+   "duration_s": 401.6,
+   "avg_offers_7": 34.3,
    "messages": []
   },
   {
@@ -130,8 +130,8 @@
    "offers_rejected": 23,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 856.9,
-   "avg_offers_7": 102.6,
+   "duration_s": 910.0,
+   "avg_offers_7": 125.7,
    "messages": []
   },
   {
@@ -143,7 +143,7 @@
    "offers_rejected": 5,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 278.1,
+   "duration_s": 287.4,
    "avg_offers_7": 71.9,
    "messages": []
   },
@@ -156,7 +156,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 128.5,
+   "duration_s": 130.3,
    "avg_offers_7": 0.0,
    "messages": []
   },
@@ -169,8 +169,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 458.4,
-   "avg_offers_7": 18.9,
+   "duration_s": 464.3,
+   "avg_offers_7": 19.0,
    "messages": []
   },
   {
@@ -182,8 +182,8 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 125.4,
-   "avg_offers_7": 11.4,
+   "duration_s": 125.5,
+   "avg_offers_7": 11.6,
    "messages": []
   },
   {
@@ -210,11 +210,9 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 189.9,
-   "avg_offers_7": 25.4,
-   "messages": [
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-   ]
+   "duration_s": 167.8,
+   "avg_offers_7": 26.0,
+   "messages": []
   },
   {
    "name": "Bee Travel (hotel only)",
@@ -225,7 +223,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 90.5,
+   "duration_s": 90.1,
    "avg_offers_7": 7.0,
    "messages": []
   },
@@ -238,7 +236,7 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 7.0,
+   "duration_s": 8.8,
    "avg_offers_7": 9.0,
    "messages": []
   },
@@ -251,7 +249,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 23.4,
+   "duration_s": 25.4,
    "avg_offers_7": 18.0,
    "messages": []
   },
@@ -264,7 +262,7 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 10.5,
+   "duration_s": 10.6,
    "avg_offers_7": 0.0,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
@@ -275,25 +273,25 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 1025,
+   "offers_parsed": 1028,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 100.3,
-   "avg_offers_7": 957.9,
+   "duration_s": 101.4,
+   "avg_offers_7": 979.9,
    "messages": []
   },
   {
    "name": "Hotel website",
    "status": "ok",
    "pages_fetched": 20,
-   "not_modified": 4,
+   "not_modified": 2,
    "offers_parsed": 19,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 176.8,
-   "avg_offers_7": 17.0,
+   "duration_s": 188.5,
+   "avg_offers_7": 17.6,
    "messages": []
   }
  ],
