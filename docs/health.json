@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T18:38",
- "started": "2026-12-22T17:30:02",
- "duration_s": 4085.6,
+ "generated": "2026-12-23T14:06",
+ "started": "2026-12-23T13:00:02",
+ "duration_s": 4013.7,
  "status": "fail",
  "failed_sources": [
   "Micazu (owner)"
@@ -20,8 +20,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 128.5,
-   "avg_offers_7": 74.6,
+   "duration_s": 130.2,
+   "avg_offers_7": 74.7,
    "messages": [
     "Travelland: no destination code or tag category on https://www.travelland.rs/destinacije/grcka/letovanje/hoteli/halkidiki/kasandra/",
     "Travelland: no destination code or tag category on https://www.travelland.rs/destinacije/grcka/letovanje/hoteli/halkidiki/sitonija/"
@@ -30,17 +30,15 @@
   {
    "name": "Olympic",
    "status": "ok",
-   "pages_fetched": 42,
+   "pages_fetched": 41,
    "not_modified": 0,
-   "offers_parsed": 132,
+   "offers_parsed": 131,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 350.6,
-   "avg_offers_7": 131.1,
-   "messages": [
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-   ]
+   "duration_s": 334.4,
+   "avg_offers_7": 131.3,
+   "messages": []
   },
   {
    "name": "AtlantiS (MK)",
@@ -51,8 +49,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 39.1,
-   "avg_offers_7": 28.4,
+   "duration_s": 49.8,
+   "avg_offers_7": 28.7,
    "messages": []
   },
   {
@@ -64,7 +62,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 384.7,
+   "duration_s": 381.0,
    "avg_offers_7": 24.0,
    "messages": []
   },
@@ -73,12 +71,12 @@
    "status": "ok",
    "pages_fetched": 4,
    "not_modified": 0,
-   "offers_parsed": 41,
+   "offers_parsed": 42,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 74.8,
-   "avg_offers_7": 41.3,
+   "duration_s": 73.1,
+   "avg_offers_7": 41.1,
    "messages": []
   },
   {
@@ -90,8 +88,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 80.7,
-   "avg_offers_7": 150.7,
+   "duration_s": 84.5,
+   "avg_offers_7": 149.3,
    "messages": []
   },
   {
@@ -103,8 +101,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 101.8,
-   "avg_offers_7": 86.6,
+   "duration_s": 99.4,
+   "avg_offers_7": 87.0,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
     "ArgusTours Thassos skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/tasos-hoteli-sopstveni-prevoz-2027"
@@ -115,12 +113,12 @@
    "status": "ok",
    "pages_fetched": 51,
    "not_modified": 0,
-   "offers_parsed": 35,
+   "offers_parsed": 36,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 404.5,
-   "avg_offers_7": 33.9,
+   "duration_s": 405.1,
+   "avg_offers_7": 34.0,
    "messages": []
   },
   {
@@ -128,12 +126,12 @@
    "status": "ok",
    "pages_fetched": 100,
    "not_modified": 0,
-   "offers_parsed": 146,
-   "offers_rejected": 16,
+   "offers_parsed": 171,
+   "offers_rejected": 23,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 944.7,
-   "avg_offers_7": 89.1,
+   "duration_s": 856.9,
+   "avg_offers_7": 102.6,
    "messages": []
   },
   {
@@ -145,7 +143,7 @@
    "offers_rejected": 5,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 276.1,
+   "duration_s": 278.1,
    "avg_offers_7": 71.9,
    "messages": []
   },
@@ -158,7 +156,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 122.4,
+   "duration_s": 128.5,
    "avg_offers_7": 0.0,
    "messages": []
   },
@@ -167,11 +165,11 @@
    "status": "ok",
    "pages_fetched": 57,
    "not_modified": 0,
-   "offers_parsed": 19,
+   "offers_parsed": 20,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 446.8,
+   "duration_s": 458.4,
    "avg_offers_7": 18.9,
    "messages": []
   },
@@ -180,12 +178,12 @@
    "status": "ok",
    "pages_fetched": 16,
    "not_modified": 0,
-   "offers_parsed": 12,
+   "offers_parsed": 11,
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 125.1,
-   "avg_offers_7": 11.3,
+   "duration_s": 125.4,
+   "avg_offers_7": 11.4,
    "messages": []
   },
   {
@@ -212,9 +210,11 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 171.2,
-   "avg_offers_7": 24.9,
-   "messages": []
+   "duration_s": 189.9,
+   "avg_offers_7": 25.4,
+   "messages": [
+    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   ]
   },
   {
    "name": "Bee Travel (hotel only)",
@@ -225,11 +225,9 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 101.7,
+   "duration_s": 90.5,
    "avg_offers_7": 7.0,
-   "messages": [
-    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-   ]
+   "messages": []
   },
   {
    "name": "Oliver's Travels",
@@ -240,7 +238,7 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 12.3,
+   "duration_s": 7.0,
    "avg_offers_7": 9.0,
    "messages": []
   },
@@ -253,7 +251,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 22.6,
+   "duration_s": 23.4,
    "avg_offers_7": 18.0,
    "messages": []
   },
@@ -266,7 +264,7 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 7.1,
+   "duration_s": 10.5,
    "avg_offers_7": 0.0,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
@@ -277,33 +275,33 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 1000,
+   "offers_parsed": 1025,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 102.2,
-   "avg_offers_7": 945.6,
+   "duration_s": 100.3,
+   "avg_offers_7": 957.9,
    "messages": []
   },
   {
    "name": "Hotel website",
    "status": "ok",
    "pages_fetched": 20,
-   "not_modified": 5,
+   "not_modified": 4,
    "offers_parsed": 19,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 181.2,
-   "avg_offers_7": 16.4,
+   "duration_s": 176.8,
+   "avg_offers_7": 17.0,
    "messages": []
   }
  ],
  "rejected_by_source": {
   "Grčka Info": {
-   "rejected": 16,
+   "rejected": 23,
    "reasons": {
-    "duplicate": 16
+    "duplicate": 23
    }
   },
   "Grčka Info (hotel price list)": {
