@@ -1,13 +1,14 @@
 {
- "generated": "2026-12-24T14:14",
- "started": "2026-12-24T13:00:02",
- "duration_s": 4458.5,
+ "generated": "2026-12-24T18:47",
+ "started": "2026-12-24T17:30:02",
+ "duration_s": 4630.5,
  "status": "fail",
  "failed_sources": [
   "Micazu (owner)"
  ],
  "problems": [
   "ArgusTours: 2 page(s) failed",
+  "Grčka Info: 2 page(s) failed, 15 of 118 offers rejected by validation",
   "Micazu (owner) refused us today (bot wall or robots.txt), 0 offers (Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/)"
  ],
  "sources": [
@@ -20,7 +21,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 132.1,
+   "duration_s": 127.3,
    "avg_offers_7": 75.0,
    "messages": [
     "Travelland: no destination code or tag category on https://www.travelland.rs/destinacije/grcka/letovanje/hoteli/halkidiki/kasandra/",
@@ -32,12 +33,12 @@
    "status": "ok",
    "pages_fetched": 41,
    "not_modified": 0,
-   "offers_parsed": 132,
+   "offers_parsed": 131,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 326.8,
-   "avg_offers_7": 131.6,
+   "duration_s": 326.2,
+   "avg_offers_7": 131.7,
    "messages": []
   },
   {
@@ -49,12 +50,9 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 119.5,
-   "avg_offers_7": 29.3,
-   "messages": [
-    "request failed (1): HTTPSConnectionPool(host='www.atlantis.mk', port=443): Read timed out. (read timeout=30)",
-    "request failed (1): HTTPSConnectionPool(host='atlantisonline.mk', port=443): Read timed out. (read timeout=30)"
-   ]
+   "duration_s": 42.0,
+   "avg_offers_7": 29.6,
+   "messages": []
   },
   {
    "name": "BulgariaSki",
@@ -65,7 +63,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 389.9,
+   "duration_s": 395.4,
    "avg_offers_7": 24.0,
    "messages": []
   },
@@ -78,8 +76,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 74.7,
-   "avg_offers_7": 41.7,
+   "duration_s": 73.8,
+   "avg_offers_7": 41.9,
    "messages": []
   },
   {
@@ -91,8 +89,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 85.6,
-   "avg_offers_7": 146.4,
+   "duration_s": 82.4,
+   "avg_offers_7": 145.0,
    "messages": []
   },
   {
@@ -104,8 +102,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 100.4,
-   "avg_offers_7": 87.0,
+   "duration_s": 96.9,
+   "avg_offers_7": 86.9,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
     "ArgusTours Thassos skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/tasos-hoteli-sopstveni-prevoz-2027"
@@ -120,22 +118,25 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 421.4,
-   "avg_offers_7": 34.4,
+   "duration_s": 409.1,
+   "avg_offers_7": 35.4,
    "messages": []
   },
   {
    "name": "Grčka Info",
-   "status": "ok",
-   "pages_fetched": 100,
+   "status": "partial",
+   "pages_fetched": 83,
    "not_modified": 0,
-   "offers_parsed": 150,
-   "offers_rejected": 21,
+   "offers_parsed": 118,
+   "offers_rejected": 15,
    "blocked": 0,
-   "errors": 0,
-   "duration_s": 1033.4,
-   "avg_offers_7": 141.4,
-   "messages": []
+   "errors": 2,
+   "duration_s": 1367.1,
+   "avg_offers_7": 152.9,
+   "messages": [
+    "Grčka Info list https://grckainfo.com/sr/smestaji/stavros/344/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/stavros/344/2/?udaljenost%5B0%5D=1",
+    "Grčka Info list https://grckainfo.com/sr/smestaji/asprovalta/342/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/asprovalta/342/?udaljenost%5B0%5D=1"
+   ]
   },
   {
    "name": "Grčka Info (hotel price list)",
@@ -146,8 +147,8 @@
    "offers_rejected": 5,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 280.3,
-   "avg_offers_7": 71.9,
+   "duration_s": 279.6,
+   "avg_offers_7": 72.0,
    "messages": []
   },
   {
@@ -159,7 +160,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 139.8,
+   "duration_s": 128.0,
    "avg_offers_7": 0.0,
    "messages": []
   },
@@ -168,12 +169,12 @@
    "status": "ok",
    "pages_fetched": 57,
    "not_modified": 0,
-   "offers_parsed": 20,
+   "offers_parsed": 19,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 445.1,
-   "avg_offers_7": 19.1,
+   "duration_s": 447.3,
+   "avg_offers_7": 19.3,
    "messages": []
   },
   {
@@ -185,11 +186,9 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 169.5,
-   "avg_offers_7": 11.7,
-   "messages": [
-    "request failed (1): HTTPSConnectionPool(host='www.halooglasi.com', port=443): Read timed out. (read timeout=30)"
-   ]
+   "duration_s": 132.6,
+   "avg_offers_7": 11.6,
+   "messages": []
   },
   {
    "name": "Radio Radio Viaggi (price sheet)",
@@ -209,14 +208,14 @@
   {
    "name": "Plan A Travel (Montenegro)",
    "status": "ok",
-   "pages_fetched": 24,
+   "pages_fetched": 25,
    "not_modified": 0,
-   "offers_parsed": 32,
+   "offers_parsed": 34,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 184.9,
-   "avg_offers_7": 26.6,
+   "duration_s": 195.7,
+   "avg_offers_7": 27.7,
    "messages": []
   },
   {
@@ -228,7 +227,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 85.2,
+   "duration_s": 89.5,
    "avg_offers_7": 7.0,
    "messages": []
   },
@@ -241,7 +240,7 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 7.0,
+   "duration_s": 9.7,
    "avg_offers_7": 9.0,
    "messages": []
   },
@@ -254,8 +253,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 26.0,
-   "avg_offers_7": 18.0,
+   "duration_s": 19.0,
+   "avg_offers_7": 17.7,
    "messages": []
   },
   {
@@ -267,7 +266,7 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 10.9,
+   "duration_s": 10.3,
    "avg_offers_7": 0.0,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
@@ -278,33 +277,35 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 1001,
+   "offers_parsed": 971,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 89.2,
-   "avg_offers_7": 994.9,
-   "messages": []
+   "duration_s": 198.6,
+   "avg_offers_7": 1005.4,
+   "messages": [
+    "request failed (1): HTTPSConnectionPool(host='www.travelland.rs', port=443): Max retries exceeded with url: /smestaj/grcka/skala-potamias/hotel-princess-golden-beach/103193/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)'))"
+   ]
   },
   {
    "name": "Hotel website",
    "status": "ok",
    "pages_fetched": 20,
-   "not_modified": 2,
+   "not_modified": 4,
    "offers_parsed": 18,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 184.7,
-   "avg_offers_7": 18.1,
+   "duration_s": 187.9,
+   "avg_offers_7": 18.6,
    "messages": []
   }
  ],
  "rejected_by_source": {
   "Grčka Info": {
-   "rejected": 21,
+   "rejected": 15,
    "reasons": {
-    "duplicate": 21
+    "duplicate": 15
    }
   },
   "Grčka Info (hotel price list)": {
