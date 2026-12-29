@@ -1,14 +1,13 @@
 {
- "generated": "2026-12-28T18:46",
- "started": "2026-12-28T17:30:03",
- "duration_s": 4609.4,
+ "generated": "2026-12-29T14:14",
+ "started": "2026-12-29T13:00:02",
+ "duration_s": 4448.2,
  "status": "fail",
  "failed_sources": [
   "Micazu (owner)"
  ],
  "problems": [
   "ArgusTours: 2 page(s) failed",
-  "Grčka Info: 1 page(s) failed, 21 of 158 offers rejected by validation",
   "Micazu (owner) refused us today (bot wall or robots.txt), 0 offers (Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/)"
  ],
  "sources": [
@@ -21,7 +20,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 130.7,
+   "duration_s": 121.3,
    "avg_offers_7": 75.0,
    "messages": [
     "Travelland: no destination code or tag category on https://www.travelland.rs/destinacije/grcka/letovanje/hoteli/halkidiki/kasandra/",
@@ -33,12 +32,12 @@
    "status": "ok",
    "pages_fetched": 40,
    "not_modified": 0,
-   "offers_parsed": 131,
+   "offers_parsed": 127,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 320.6,
-   "avg_offers_7": 131.4,
+   "duration_s": 319.6,
+   "avg_offers_7": 131.3,
    "messages": []
   },
   {
@@ -50,7 +49,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 52.9,
+   "duration_s": 64.8,
    "avg_offers_7": 30.0,
    "messages": []
   },
@@ -63,7 +62,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 410.7,
+   "duration_s": 397.6,
    "avg_offers_7": 24.0,
    "messages": []
   },
@@ -76,8 +75,8 @@
    "offers_rejected": 4,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 29.3,
-   "avg_offers_7": 44.1,
+   "duration_s": 33.0,
+   "avg_offers_7": 46.6,
    "messages": []
   },
   {
@@ -89,8 +88,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 81.5,
-   "avg_offers_7": 142.9,
+   "duration_s": 78.1,
+   "avg_offers_7": 140.7,
    "messages": []
   },
   {
@@ -98,12 +97,12 @@
    "status": "partial",
    "pages_fetched": 3,
    "not_modified": 0,
-   "offers_parsed": 85,
+   "offers_parsed": 84,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 97.0,
-   "avg_offers_7": 86.4,
+   "duration_s": 101.9,
+   "avg_offers_7": 86.1,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
     "ArgusTours Thassos skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/tasos-hoteli-sopstveni-prevoz-2027"
@@ -118,24 +117,22 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 440.5,
-   "avg_offers_7": 35.6,
+   "duration_s": 426.3,
+   "avg_offers_7": 35.7,
    "messages": []
   },
   {
    "name": "Grčka Info",
-   "status": "partial",
-   "pages_fetched": 91,
+   "status": "ok",
+   "pages_fetched": 102,
    "not_modified": 0,
-   "offers_parsed": 158,
-   "offers_rejected": 21,
+   "offers_parsed": 156,
+   "offers_rejected": 25,
    "blocked": 0,
-   "errors": 1,
-   "duration_s": 1073.2,
-   "avg_offers_7": 151.4,
-   "messages": [
-    "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/4/?udaljenost%5B0%5D=1"
-   ]
+   "errors": 0,
+   "duration_s": 1114.6,
+   "avg_offers_7": 153.1,
+   "messages": []
   },
   {
    "name": "Grčka Info (hotel price list)",
@@ -146,7 +143,7 @@
    "offers_rejected": 5,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 290.9,
+   "duration_s": 286.8,
    "avg_offers_7": 71.7,
    "messages": []
   },
@@ -159,7 +156,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 131.8,
+   "duration_s": 134.5,
    "avg_offers_7": 0.0,
    "messages": []
   },
@@ -172,8 +169,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 439.3,
-   "avg_offers_7": 19.3,
+   "duration_s": 472.4,
+   "avg_offers_7": 19.1,
    "messages": []
   },
   {
@@ -181,13 +178,15 @@
    "status": "ok",
    "pages_fetched": 16,
    "not_modified": 0,
-   "offers_parsed": 11,
-   "offers_rejected": 1,
+   "offers_parsed": 12,
+   "offers_rejected": 2,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 141.2,
-   "avg_offers_7": 11.3,
-   "messages": []
+   "duration_s": 166.7,
+   "avg_offers_7": 11.1,
+   "messages": [
+    "request failed (1): HTTPSConnectionPool(host='www.halooglasi.com', port=443): Read timed out. (read timeout=30)"
+   ]
   },
   {
    "name": "Radio Radio Viaggi (price sheet)",
@@ -213,8 +212,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 199.1,
-   "avg_offers_7": 30.6,
+   "duration_s": 206.7,
+   "avg_offers_7": 31.7,
    "messages": []
   },
   {
@@ -226,7 +225,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 88.9,
+   "duration_s": 84.2,
    "avg_offers_7": 7.0,
    "messages": []
   },
@@ -239,7 +238,7 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 10.2,
+   "duration_s": 12.1,
    "avg_offers_7": 9.0,
    "messages": []
   },
@@ -252,8 +251,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 24.2,
-   "avg_offers_7": 17.1,
+   "duration_s": 26.5,
+   "avg_offers_7": 16.9,
    "messages": []
   },
   {
@@ -265,7 +264,7 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 7.3,
+   "duration_s": 10.2,
    "avg_offers_7": 0.0,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
@@ -276,25 +275,25 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 1003,
+   "offers_parsed": 997,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 99.7,
-   "avg_offers_7": 1003.3,
+   "duration_s": 99.5,
+   "avg_offers_7": 1003.7,
    "messages": []
   },
   {
    "name": "Hotel website",
    "status": "ok",
    "pages_fetched": 20,
-   "not_modified": 4,
+   "not_modified": 2,
    "offers_parsed": 18,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 180.1,
-   "avg_offers_7": 18.6,
+   "duration_s": 184.0,
+   "avg_offers_7": 18.4,
    "messages": []
   }
  ],
@@ -306,9 +305,9 @@
    }
   },
   "Grčka Info": {
-   "rejected": 21,
+   "rejected": 25,
    "reasons": {
-    "duplicate": 21
+    "duplicate": 25
    }
   },
   "Grčka Info (hotel price list)": {
@@ -318,9 +317,9 @@
    }
   },
   "Halo Oglasi (owner)": {
-   "rejected": 1,
+   "rejected": 2,
    "reasons": {
-    "duplicate": 1
+    "duplicate": 2
    }
   },
   "Oliver's Travels": {
