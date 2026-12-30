@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-30T14:17",
- "started": "2026-12-30T13:00:04",
- "duration_s": 4654.5,
+ "generated": "2026-12-30T18:46",
+ "started": "2026-12-30T17:30:04",
+ "duration_s": 4601.8,
  "status": "fail",
  "failed_sources": [
   "Micazu (owner)"
  ],
  "problems": [
   "ArgusTours: 2 page(s) failed",
-  "Grčka Info: 8 page(s) failed",
+  "Grčka Info: 7 page(s) failed, 4 of 25 offers rejected by validation",
   "Micazu (owner) refused us today (bot wall or robots.txt), 0 offers (Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/)"
  ],
  "sources": [
@@ -21,7 +21,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 124.3,
+   "duration_s": 126.2,
    "avg_offers_7": 75.0,
    "messages": [
     "Travelland: no destination code or tag category on https://www.travelland.rs/destinacije/grcka/letovanje/hoteli/halkidiki/kasandra/",
@@ -33,12 +33,12 @@
    "status": "ok",
    "pages_fetched": 42,
    "not_modified": 0,
-   "offers_parsed": 128,
+   "offers_parsed": 127,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 337.0,
-   "avg_offers_7": 130.1,
+   "duration_s": 331.0,
+   "avg_offers_7": 129.6,
    "messages": []
   },
   {
@@ -50,7 +50,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 46.3,
+   "duration_s": 39.1,
    "avg_offers_7": 30.0,
    "messages": []
   },
@@ -63,7 +63,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 377.0,
+   "duration_s": 389.0,
    "avg_offers_7": 24.0,
    "messages": []
   },
@@ -76,8 +76,8 @@
    "offers_rejected": 4,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 25.9,
-   "avg_offers_7": 51.3,
+   "duration_s": 20.8,
+   "avg_offers_7": 52.6,
    "messages": []
   },
   {
@@ -89,8 +89,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 81.2,
-   "avg_offers_7": 136.4,
+   "duration_s": 77.0,
+   "avg_offers_7": 134.3,
    "messages": []
   },
   {
@@ -102,8 +102,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 2,
-   "duration_s": 98.9,
-   "avg_offers_7": 85.3,
+   "duration_s": 95.4,
+   "avg_offers_7": 84.9,
    "messages": [
     "ArgusTours Kassandra, Halkidiki skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/halkidiki-hoteli-sopstveni-prevoz-2027",
     "ArgusTours Thassos skipped: gave up after retries: https://argus.rs/aranzmani/letovanje/grcka/tasos-hoteli-sopstveni-prevoz-2027"
@@ -118,27 +118,27 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 413.5,
-   "avg_offers_7": 35.7,
+   "duration_s": 414.3,
+   "avg_offers_7": 35.6,
    "messages": []
   },
   {
    "name": "Grčka Info",
    "status": "partial",
-   "pages_fetched": 5,
+   "pages_fetched": 18,
    "not_modified": 0,
-   "offers_parsed": 5,
-   "offers_rejected": 0,
+   "offers_parsed": 25,
+   "offers_rejected": 4,
    "blocked": 0,
-   "errors": 8,
-   "duration_s": 1542.9,
-   "avg_offers_7": 136.0,
+   "errors": 7,
+   "duration_s": 1493.0,
+   "avg_offers_7": 112.3,
    "messages": [
-    "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-sitonija/210/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-sitonija/210/?udaljenost%5B0%5D=1",
-    "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/?udaljenost%5B0%5D=1",
-    "Grčka Info list https://grckainfo.com/sr/smestaji/paralia/333/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/paralia/333/?udaljenost%5B0%5D=1",
-    "Grčka Info list https://grckainfo.com/sr/smestaji/leptokarija/335/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/leptokarija/335/2/?udaljenost%5B0%5D=1",
-    "Grčka Info list https://grckainfo.com/sr/smestaji/nei-pori/337/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/nei-pori/337/?udaljenost%5B0%5D=1"
+    "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-sitonija/210/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-sitonija/210/2/?udaljenost%5B0%5D=1",
+    "Grčka Info list https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/halkidiki-kasandra/209/2/?udaljenost%5B0%5D=1",
+    "Grčka Info list https://grckainfo.com/sr/smestaji/leptokarija/335/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/leptokarija/335/?udaljenost%5B0%5D=1",
+    "Grčka Info list https://grckainfo.com/sr/smestaji/nei-pori/337/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/nei-pori/337/?udaljenost%5B0%5D=1",
+    "Grčka Info list https://grckainfo.com/sr/smestaji/stavros/344/?udaljenost%5B0%5D=1 skipped: gave up after retries: https://grckainfo.com/sr/smestaji/stavros/344/?udaljenost%5B0%5D=1"
    ]
   },
   {
@@ -150,7 +150,7 @@
    "offers_rejected": 5,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 267.9,
+   "duration_s": 275.5,
    "avg_offers_7": 71.7,
    "messages": []
   },
@@ -163,7 +163,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 127.7,
+   "duration_s": 121.3,
    "avg_offers_7": 0.0,
    "messages": []
   },
@@ -176,8 +176,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 456.0,
-   "avg_offers_7": 18.7,
+   "duration_s": 462.5,
+   "avg_offers_7": 18.4,
    "messages": []
   },
   {
@@ -189,8 +189,8 @@
    "offers_rejected": 2,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 128.5,
-   "avg_offers_7": 11.3,
+   "duration_s": 129.1,
+   "avg_offers_7": 11.4,
    "messages": []
   },
   {
@@ -217,9 +217,11 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 198.9,
-   "avg_offers_7": 34.0,
-   "messages": []
+   "duration_s": 210.3,
+   "avg_offers_7": 35.1,
+   "messages": [
+    "request failed (1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   ]
   },
   {
    "name": "Bee Travel (hotel only)",
@@ -230,7 +232,7 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 90.5,
+   "duration_s": 88.4,
    "avg_offers_7": 7.0,
    "messages": []
   },
@@ -243,7 +245,7 @@
    "offers_rejected": 1,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 14.0,
+   "duration_s": 13.7,
    "avg_offers_7": 9.0,
    "messages": []
   },
@@ -256,8 +258,8 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 21.8,
-   "avg_offers_7": 16.3,
+   "duration_s": 23.8,
+   "avg_offers_7": 16.0,
    "messages": []
   },
   {
@@ -269,7 +271,7 @@
    "offers_rejected": 0,
    "blocked": 1,
    "errors": 0,
-   "duration_s": 9.2,
+   "duration_s": 11.0,
    "avg_offers_7": 0.0,
    "messages": [
     "Micazu stopped (respecting the block): 403 bot challenge at https://www.micazu.com/vacation-rentals/bulgaria/pirin-mountains/bansko/"
@@ -280,12 +282,12 @@
    "status": "ok",
    "pages_fetched": 12,
    "not_modified": 0,
-   "offers_parsed": 840,
+   "offers_parsed": 859,
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 99.4,
-   "avg_offers_7": 982.9,
+   "duration_s": 98.4,
+   "avg_offers_7": 956.0,
    "messages": []
   },
   {
@@ -297,13 +299,19 @@
    "offers_rejected": 0,
    "blocked": 0,
    "errors": 0,
-   "duration_s": 177.2,
-   "avg_offers_7": 18.1,
+   "duration_s": 172.4,
+   "avg_offers_7": 18.0,
    "messages": []
   }
  ],
  "rejected_by_source": {
   "Savana Travel": {
+   "rejected": 4,
+   "reasons": {
+    "duplicate": 4
+   }
+  },
+  "Grčka Info": {
    "rejected": 4,
    "reasons": {
     "duplicate": 4
